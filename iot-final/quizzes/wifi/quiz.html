@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f5f7fc">
+<title>7차시 · WiFi 무선 통신 · 5지선다 모의고사</title>
+<style>
+:root{font:16px/1.55 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;color:#172842;background:#f5f7fc;--blue:#254fb6;--pale:#e9efff;--line:#dae1ed;--muted:#576781;--green:#09664c;--red:#ae3d2c}
+*{box-sizing:border-box}body{margin:0;letter-spacing:-.02em;word-break:keep-all;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}h1,h2,p,pre{margin:0}
+button,a,input{font:inherit;letter-spacing:inherit;color:inherit;touch-action:manipulation}button,a.action{background:none;cursor:pointer;border:0;display:inline-flex;gap:7px;justify-content:center;align-items:center;padding:9px 12px;line-height:1.45;border-radius:12px;font-weight:600;text-decoration:none}
+button[disabled]{cursor:default}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #789bfe;outline-offset:3px}
+svg{width:19px;height:19px;flex:none}button.soft{background:var(--pale);color:var(--blue)}
+.primary,a.primary{background:var(--blue);color:white;min-width:118px;border-radius:24px;min-height:45px;padding:10px 21px}
+.muted{color:var(--muted)}.link{color:var(--blue)}.warn{color:#9a4615}.small{font-size:.88rem;font-weight:550}
+header,.row,footer,.tiprow,.tools{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{margin:0 auto;padding:22px 5px 19px}.brand{display:flex;align-items:center;gap:10px;font-weight:740;font-size:1.06rem}.icon{width:33px;height:33px;border-radius:11px;display:grid;place-items:center;background:#dee8ff;color:#1f47ac}.icon svg{width:23px;height:23px}
+#save{font-size:.88rem;padding:7px 8px;white-space:nowrap}#save .saved{color:var(--green)}.wrap{max-width:764px;padding:0 18px 36px;margin:0 auto}
+article{padding:26px 34px 24px;background:#fff;border-radius:24px;border:1px solid #e0e6ef;box-shadow:0 4px 15px #40547705}
+.meta{font-size:.95rem;color:var(--muted);font-weight:550}.meta button{padding:4px 0;color:var(--blue);font-size:.94rem;font-weight:650}.meta b{color:#1a2d4e;font-weight:750;font-variant-numeric:tabular-nums}
+.rail{display:flex;gap:4px;margin:12px 0 23px}.rail i{height:5px;border-radius:8px;flex:1;background:#e8edf5}.rail .past{background:#a9bef9}.rail .current{background:var(--blue)}.rail .miss{background:#f7af86}
+h1{font-size:1.37rem;letter-spacing:-.033em;line-height:1.5;font-weight:730;margin:0 0 17px}.art{display:flex;width:100%;padding:9px 12px;margin:0 auto 11px;border-radius:15px;background:#f3f7f9;position:relative;justify-content:center;align-items:center;border:1px solid #e7ecf2}
+.art img{display:block;max-height:166px;max-width:100%;width:auto;height:auto;object-fit:contain}.art span{position:absolute;right:5px;top:5px;color:var(--muted);padding:5px;border-radius:10px;background:#ffffffd9;display:inline-flex}.art span svg{width:16px;height:16px}
+pre{background:#f3f6fe;color:#173562;padding:15px 18px;border-radius:14px;font:500 .98rem/1.55 Menlo,Consolas,monospace;letter-spacing:-.04em;white-space:pre-wrap;word-break:normal;margin-bottom:14px;overflow-wrap:anywhere}
+pre b{color:#2954c8}pre em{font-weight:bold;color:#8b3aad;font-style:normal}
+.opts{display:grid;gap:10px;margin:18px 0 10px}
+.opt{display:flex;justify-content:flex-start;align-items:center;text-align:left;background:#fff;border:1.4px solid var(--line);min-height:57px;gap:14px;padding:12px 16px;border-radius:15px;font-weight:520;font-size:1.04rem}
+.opt .letter{width:30px;height:30px;display:grid;place-items:center;background:#eff2f8;color:#4b5973;flex:none;border-radius:50%;font-size:.9rem;font-weight:670;letter-spacing:0}.opt svg{margin-left:auto}
+.opt.win{color:var(--green);border-color:#59ad91;background:#edf9f2;font-weight:680}.opt.win .letter{color:white;background:#167758}.opt.no{color:var(--red);background:#fff4ee;border-color:#e08b70}.opt.no .letter{color:white;background:#b34b31}.opt.else{color:#63728a}
+.tiprow{min-height:46px;gap:3px}.tiprow button{font-size:.92rem;padding:10px 3px}
+.explain{margin:14px 0 0;padding:15px 18px;background:#f3f6fc;border-radius:14px;font-size:1rem;color:#304362;scroll-margin-top:15px}
+.explain strong{display:block;font-size:1.02rem;margin:0 0 3px;color:var(--blue)}.explain.right strong{color:var(--green)}.explain.wrong strong{color:var(--red)}
+.tip{padding:2px 4px 10px;color:var(--muted);font-size:.96rem}footer{margin-top:18px;border-top:1px solid #e7ecf3;padding-top:17px}.prev{padding-left:3px;color:var(--muted)}.prev:disabled{color:#a0aabd}
+.tools{gap:6px;font-size:.91rem;padding:7px 4px;color:var(--muted)}.tools button{font-weight:550;padding:9px 3px}.tools svg{width:16px;height:16px}.tools .detail{font-size:.84rem}
+#notice{margin:0 0 14px;padding:13px 17px;background:#fff4dd;border-radius:14px;color:#804611;font-size:.94rem}
+#notice button{padding:3px 6px;text-decoration:underline}
+dialog{padding:22px;border:1px solid var(--line);background:white;border-radius:22px;width:min(calc(100% - 24px),450px);margin:auto;color:inherit;max-height:90vh;max-height:90dvh}dialog::backdrop{background:#10234365}
+dialog h2{font-size:1.2rem}dialog p{margin:12px 0;color:var(--muted)}dialog .close{padding:7px}dialog .full{display:flex;width:100%;margin-top:12px}dialog .row b{font-size:1rem}
+.setrow{font-size:1rem;display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid var(--line);width:100%;padding:15px 16px;margin:10px 0}.setrow.active{border-color:#afc5ff;background:#f0f4ff;color:var(--blue)}
+.sub{font-size:.9rem;color:var(--muted);font-weight:500}dialog.picture{padding:12px;width:min(1100px,96%)}.large{overflow:auto;background:#f3f7f9;display:flex;margin-top:10px}.large img{margin:auto;width:100%;min-width:635px;max-width:1100px;object-fit:contain}.large img.narrow{min-width:330px;max-width:605px}
+#end{text-align:center;margin:24px 0 10px;padding:10px 0 15px}#end h1{font-size:1.45rem;margin:0 0 8px}#end .score{font-size:2.1rem;font-weight:800;margin:14px 0 5px;color:var(--blue)}#end p{color:var(--muted)}.endactions{display:flex;gap:10px;margin:25px 0 15px;flex-wrap:wrap;align-items:center;justify-content:center}
+input[type=text]{min-width:0;width:100%;display:block;border:1px solid #b5c2d8;border-radius:10px;padding:11px;margin-top:7px;font:15px/1.55 Menlo,monospace}summary{cursor:pointer;font-weight:650;color:var(--blue);margin-top:14px;font-size:.94rem}
+hr{border:0;border-top:1px solid var(--line);margin:17px 0}.origin{display:flex;align-items:center;gap:6px;margin-bottom:15px;font-weight:600;color:var(--gray)}.quiet{font-size:.88rem;color:var(--muted);margin-top:8px}
+[hidden]{display:none!important}
+@media(hover:hover){button:not(:disabled):hover{background:#edf2ff;color:#173e9a}button.opt:not(:disabled):hover{border-color:#7496e6;background:#f3f7ff}.primary:not(:disabled):hover{background:#153ea4;color:white}.art:hover{outline:2px solid #b5c8ed}}
+@media(max-width:600px){.wrap{padding:0 11px 18px}header{padding:14px 5px}.brand{font-size:.98rem;gap:7px}.icon{width:28px;height:28px}.icon svg{width:20px;height:20px}#save{padding:6px 0;gap:4px;font-size:.82rem}#save svg{width:16px;height:16px}article{padding:18px 16px 15px;border-radius:20px}.rail{margin:9px 0 17px;gap:3px}.meta,.meta button{font-size:.88rem}h1{font-size:1.16rem;margin-bottom:14px}.art{padding:8px 4px;margin-bottom:12px}.art img{max-height:138px}.art span{top:2px;right:2px;padding:3px}.art span svg{width:13px;height:13px}.opts{gap:8px;margin-top:14px}.opt{min-height:51px;gap:10px;font-size:1rem;padding:10px 12px}.opt .letter{height:27px;width:27px}.tiprow{min-height:42px}footer{padding-top:12px;margin-top:9px}.explain{padding:12px 14px;margin:12px 0 14px}.primary{min-height:43px}pre{font-size:.86rem;padding:12px 11px}.tools{font-size:.84rem}.tools .detail{font-size:.8rem}.tiprow button{font-size:.88rem}dialog{padding:18px}.endactions{flex-direction:column}.endactions button{width:100%}}
+@media(max-width:350px){.brand{font-size:.86rem}.icon{display:none}article{padding:14px}.tools .detail{display:none}.tools{justify-content:flex-end}}
+ .box{white-space:pre-wrap;line-height:1.7;padding:12px 16px;border:1px solid #ccd6e5;border-radius:12px;margin:10px 0 15px;font-size:.97rem;word-break:keep-all;overflow-wrap:anywhere}.box b{display:block;color:#465473;font-size:.86rem}.opt{min-height:46px;padding:8px 13px;line-height:1.45}.opts{gap:7px}.opt .letter{font:normal 1.26rem Arial,sans-serif;background:none;color:inherit;width:23px;height:26px}.rail{margin-bottom:14px}pre{font-size:clamp(.75rem,2vw,.94rem);line-height:1.5}h1{font-size:clamp(1.13rem,3vw,1.35rem);line-height:1.55}.explain small{margin-left:12px}  .explain{line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}.explain p{margin:4px 0 12px}.explain h3{font-size:.91rem;margin:14px 0 0;color:#234885}.explain.wrong{background:#f6f8fe}.explain .my{border-left:3px solid #ce6751;padding-left:12px;color:#893b2b}.explain details{margin-top:12px}.explain summary{cursor:pointer;font-size:.93rem}.explain strong{line-height:1.5}.explain summary+p{margin-top:10px}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style></head>
+<body>
+<div class="wrap">
+<header><div class="brand"><span class="icon"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" fill="none"><path d="M3 14h5V6h6v12h5v-8h2"/><circle cx="3" cy="14" r="1"/><circle cx="21" cy="10" r="1"/></svg></span>7차시 · WiFi 무선 통신</div><button class="muted" id="save" data-do="storage" aria-live="polite">저장 확인 중</button></header>
+<div id="notice" hidden></div>
+<main id="screen"><article>진도를 불러오고 있어요.<noscript>이 파일을 다운로드한 뒤 Safari 또는 Chrome에서 열어 주세요.</noscript></article></main>
+<div class="tools"><span class="detail" id="total"></span><button data-do="sets" id="sets">회차 선택</button></div>
+</div>
+<dialog id="modal"></dialog>
+<script type="application/json" id="checkpoint">null</script>
+<script>
+'use strict';
+const bank=[{"stem": "수신 보드 A가 직접 무선 네트워크를 만들고 제어 보드 B가 접속한다. (가)와 (나)에 들어갈 함수를 순서대로 고른 것은?", "code": "// 보드 A\nWiFi.(가)(ssid, pass);\n// 보드 B\nWiFi.(나)(ssid, pass);", "box": "", "kind": "코드 해석", "answer": 2, "choices": ["begin, begin", "begin, beginAP", "beginAP, begin", "beginAP, beginAP", "config, begin"], "err": ["둘 다 기존 네트워크에 접속을 시도해. 문제에서 네트워크를 만들 보드는 A야.", "B가 명령을 보낸다는 이유로 B가 AP가 되지는 않아. 이 순서라면 B가 핫스팟을 만들게 돼.", "", "둘 다 네트워크를 만들면 B가 A의 네트워크에 접속하는 단계가 빠져.", "config는 IP 등을 설정하는 함수야. IP를 정하는 것만으로는 핫스팟이 생기지 않아."], "hint": "어느 보드가 핫스팟을 켜는 역할일까?", "why": "A는 beginAP로 접속을 기다려. B는 begin으로 A의 WiFi에 접속한 다음 명령을 보내. 이 구성에서는 별도 공유기가 없어도 돼.", "concept": "AP는 다른 기기가 접속할 무선 네트워크를 만들고, STA는 그 네트워크에 접속해. 명령을 먼저 보내는 쪽과 WiFi를 만드는 쪽은 서로 다를 수 있어.", "topic": "AP와 STA"}, {"stem": "내장 LED와 외부 LED가 모두 꺼진 상태에서 다음 명령을 순서대로 처리하였다. 마지막 명령 직후 D13의 상태와 D9의 PWM 값은?", "code": "", "box": "LED_ON → PWM:180 → TOGGLE → PING → TOGGLE", "kind": "개념 적용", "answer": 0, "choices": ["켜짐, 180", "켜짐, 255", "꺼짐, 180", "꺼짐, 0", "켜짐, 0"], "err": ["", "D13에 HIGH를 출력해도 D9가 최댓값으로 바뀌지 않아. D9의 마지막 명령은 PWM:180이야.", "첫 TOGGLE 뒤의 상태야. 마지막 TOGGLE에서 한 번 더 뒤집어야 해.", "두 LED를 같은 출력처럼 처리하면 안 돼. 반전은 D13에만 두 번 적용돼.", "내장 LED가 꺼지는 순간에도 D9에 설정한 PWM 값은 유지돼."], "hint": "종이에 D13과 D9 칸을 따로 만들어 봐.", "why": "D13은 켜짐 → 첫 반전으로 꺼짐 → 두 번째 반전으로 켜짐이야. D9는 두 번째 명령에서 180이 된 뒤 다시 바뀌지 않아.", "concept": "D13은 LED_ON, LED_OFF, TOGGLE로 바꾸고 D9는 PWM 명령으로 조절해. PING은 통신이 되는지만 확인해.", "topic": "두 출력 핀"}, {"stem": "보드 B의 D2와 GND 사이에 버튼을 연결하였다. 버튼을 누르기 시작할 때만 명령을 보내는 조건은? 단, 채터링은 무시한다.", "code": "// setup에서 pinMode(2, INPUT_PULLUP) 실행\nint now = digitalRead(2);\nif ( _____ ) sendCommand(\"TOGGLE\");\nprev = now;", "box": "prev의 초깃값은 HIGH이다.", "kind": "코드 해석", "answer": 3, "choices": ["now == LOW", "prev != now", "prev == HIGH && now == HIGH", "prev == HIGH && now == LOW", "prev == LOW && now == HIGH"], "err": ["누르고 있는 내내 참이라서 loop가 반복될 때마다 명령을 보내게 돼.", "입력이 바뀌는 두 순간을 모두 잡아. 누를 때와 뗄 때 각각 한 번씩 전송돼.", "버튼을 계속 떼고 있는 상태야. 실제로 누르면 now가 LOW로 바뀌어.", "", "이 변화는 버튼을 떼는 순간이야. 누르는 순간과 방향이 반대야."], "hint": "버튼을 떼고 있을 때 D2의 전압을 먼저 생각해 봐.", "why": "뗌 → 누름은 HIGH → LOW야. 계속 눌러 LOW → LOW가 되면 두 번째부터는 전송하지 않아.", "concept": "내부 풀업은 버튼이 열려 있을 때 입력을 HIGH로 유지해. 누르면 GND와 연결돼 LOW가 돼. prev는 직전 값, now는 이번 값이야.", "topic": "풀업과 상태 변화"}, {"stem": "다음 코드에서 cmd가 \"PWM:300\"일 때 (가) 직후의 n과 (나) 직후의 n을 순서대로 고른 것은?", "code": "int n = cmd.substring(4).toInt();  // (가)\nn = constrain(n, 0, 255);         // (나)\nanalogWrite(9, n);", "box": "", "kind": "코드 해석", "answer": 4, "choices": ["0, 0", "300, 44", "300, 300", "255, 255", "300, 255"], "err": ["콜론은 인덱스 3이야. 4부터 잘라 내면 첫 문자가 숫자 3이어서 정상적으로 변환돼.", "44는 300을 256으로 나눈 나머지야. constrain은 나머지를 구하지 않고 상한에서 멈춰.", "두 번째 줄에서 반환값을 n에 다시 저장하므로 300이 유지되지 않아.", "첫 줄은 문자열을 정수로만 바꿔. 255로 제한하는 시점은 두 번째 줄이야.", ""], "hint": "P의 인덱스는 0이야. 숫자 3의 인덱스는 몇일까?", "why": "P, W, M, 콜론이 0~3번이므로 남는 문자열은 \"300\"이야. 정수 300을 만든 뒤 255보다 커서 255로 제한해.", "concept": "substring(4)는 네 글자를 건너뛰고 인덱스 4부터 끝까지 가져와. toInt는 숫자로 변환하고 constrain은 범위 밖의 값만 경곗값으로 바꿔.", "topic": "문자열과 범위 제한"}, {"stem": "다음 실습에서 B가 명령을 보낼 목적지와 A가 응답을 보낼 목적지를 순서대로 바르게 짝지은 것은?", "code": "// A의 응답 코드\nUdp.beginPacket(Udp.remoteIP(), Udp.remotePort());", "box": "A의 IP는 192.168.4.1, 수신 포트는 4210이다.\nB의 IP는 192.168.4.2, 송수신 포트는 4211이다.\n보기에서 A와 B는 각 보드의 IP를 뜻한다.", "kind": "코드 해석", "answer": 1, "choices": ["A의 4211 → B의 4210", "A의 4210 → B의 4211", "A의 4210 → B의 4210", "B의 4210 → A의 4211", "B의 4211 → A의 4210"], "err": ["보드의 순서는 맞지만 4211은 B가 열어 둔 포트야.", "", "명령 목적지는 맞아. 응답은 A의 포트를 복사하지 않고 B가 보낸 출발지 포트로 보내.", "명령을 받을 장치는 A야. 각 장치의 실제 수신 포트도 다시 연결해 봐.", "두 목적지의 순서가 바뀌었어. 첫 번째는 B가 명령을 보내는 상대방이야."], "hint": "먼저 누가 보냈고 누가 답하는지 표시해 봐.", "why": "명령은 B에서 A의 4210으로 가. A가 받은 패킷의 출발지는 B의 4211이므로 답장은 거기로 돌아가.", "concept": "IP는 장치를, 포트는 그 장치에서 데이터를 받을 곳을 구분해. remoteIP와 remotePort는 방금 받은 패킷의 출발지 정보를 알려 줘.", "topic": "IP와 포트"}, {"stem": "다음 코드에서 줄바꿈 없이 LED_OFF를 수신하였다. 읽기 요청의 최대 바이트 수, len, 널 문자가 들어갈 배열 인덱스를 차례대로 고른 것은?", "code": "char buf[64];\nint len = Udp.read(buf, sizeof(buf) - 1);\nbuf[len] = '\\0';", "box": "단, 수신 오류는 없으며 각 문자는 1바이트이다.", "kind": "코드 해석", "answer": 4, "choices": ["64, 7, 7", "63, 7, 6", "63, 63, 63", "63, 8, 7", "63, 7, 7"], "err": ["배열 전체 크기는 64지만 read에 전달하는 두 번째 인수는 64에서 1을 뺀 값이야.", "6번은 마지막 F가 들어 있는 자리야. 여기에 널 문자를 넣으면 LED_OF만 남아.", "63은 읽을 수 있는 최대 길이야. 실제 도착한 데이터는 7바이트뿐이야.", "널 문자는 수신 후 코드에서 직접 넣어. 읽은 바이트 수에 포함되지 않아.", ""], "hint": "밑줄도 문자 하나야. 배열은 0번부터 시작해.", "why": "LED_OFF는 3＋1＋3＝7글자야. 0~6번에 내용이 들어가고 바로 다음인 7번에 널 문자를 넣어. 최대 요청량은 64−1＝63이야.", "concept": "64칸 중 마지막 한 칸은 문자열의 끝을 표시하는 널 문자용으로 남겨. read의 반환값은 실제로 읽은 바이트 수야.", "topic": "배열과 문자열 종료"}, {"stem": "다음 중 수신 보드가 내장 LED를 켜고 OK:LED_ON을 응답하는 입력만을 모두 고른 것은?", "code": "cmd.trim();\nif (cmd == \"LED_ON\") {\n  digitalWrite(13, HIGH);\n  return \"OK:LED_ON\";\n}\nreturn \"ERR:UNKNOWN_CMD\";", "box": "ㄱ. \" LED_ON \"     ㄴ. \"led_on\"\nㄷ. \"LED_ON\\n\"     ㄹ. \"LED_ ON\"\n단, \\n은 줄바꿈 문자이다.", "kind": "코드 해석", "answer": 1, "choices": ["ㄱ, ㄷ, ㄹ", "ㄱ, ㄷ", "ㄱ, ㄴ, ㄷ", "ㄱ, ㄹ", "ㄱ, ㄴ"], "err": ["ㄹ의 밑줄 뒤 공백은 두 글자 사이에 있어 그대로 유지돼.", "", "ㄴ만 빼야 해. trim은 대소문자를 변환하지 않아.", "ㄹ의 공백은 문자열 가운데에 있어. ㄷ의 끝에 붙은 줄바꿈과 위치가 달라.", "ㄴ의 소문자는 대문자로 바뀌지 않아. 반면 ㄷ의 줄바꿈은 끝에 있어서 제거돼."], "hint": "trim이 문자열의 어느 위치를 바꾸는지 떠올려 봐.", "why": "ㄱ은 양끝 공백, ㄷ은 마지막 줄바꿈이 없어져 LED_ON이 돼. ㄴ은 소문자로 남고 ㄹ은 중간 공백이 남아.", "concept": "trim은 양 끝의 공백, 줄바꿈 등을 없애. 가운데 공백과 영문 대소문자는 그대로 남아. 문자열 비교는 모든 글자가 같아야 참이야.", "topic": "문자열 비교"}, {"stem": "보드 B의 A0 입력값이 512일 때 실제 전송할 명령은? 단, 전송 시간 조건은 만족한다.", "code": "int lastPwm = 124;\nint pwm = map(analogRead(A0), 0, 1023, 0, 255);\nif (abs(pwm - lastPwm) >= 3)\n  sendCommand(\"PWM:\" + String(pwm));", "box": "", "kind": "코드 해석", "answer": 0, "choices": ["PWM:127", "전송하지 않음", "PWM:255", "PWM:128", "PWM:512"], "err": ["", "차이가 정확히 3이야. 조건이 3 초과가 아니라 3 이상이므로 전송해.", "512를 상한 255로 제한한 결과야. 여기서는 map이 전체 입력 범위를 비례 변환해.", "절반 정도라 128로 반올림하기 쉬워. map의 정수 나눗셈은 소수 부분을 버려.", "512는 변환 전 A0 입력값이야. 문자열에 붙이는 변수는 변환 후의 pwm이야."], "hint": "map 계산 후 이전 값과의 차이도 확인해 봐.", "why": "512×255÷1023＝127.63…에서 소수 부분을 버리면 127이야. 127−124＝3이고 3 이상에 해당하므로 PWM:127을 보내.", "concept": "10비트 입력의 최댓값은 1023, 8비트 PWM의 최댓값은 255야. map은 정수 연산으로 비례 변환하고 abs는 방향을 무시한 변화량을 구해.", "topic": "ADC와 PWM"}, {"stem": "다음 코드에서 WiFi 모듈은 정상이고 펌웨어 버전 비교식만 참이다. AP 생성에 성공했다면 출력 순서는?", "code": "if (WiFi.status() == WL_NO_MODULE) {\n  Serial.print(\"A\"); while (true);\n}\nif (fv < WIFI_FIRMWARE_LATEST_VERSION)\n  Serial.print(\"B\");\nif (WiFi.beginAP(ssid, pass) != WL_AP_LISTENING) {\n  Serial.print(\"C\"); while (true);\n}\nSerial.print(\"D\");", "box": "", "kind": "코드 해석", "answer": 3, "choices": ["B", "BC", "ABD", "BD", "D"], "err": ["펌웨어 경고 뒤에는 무한 반복이 없어. AP 생성 코드로 계속 진행해.", "C는 AP 생성에 실패했을 때만 출력해. 성공했으므로 != 비교 결과가 거짓이야.", "A는 모듈 통신 실패일 때만 나와. 게다가 A를 출력하면 무한 반복 때문에 B까지 갈 수 없어.", "", "펌웨어 버전 비교식이 참이라는 조건을 다시 봐. D 전에 B도 출력돼."], "hint": "출력문 다음에 무한 반복이 있는지 확인해 봐.", "why": "모듈 정상이라 A를 건너뛰고, 펌웨어 비교식이 참이라 B를 출력해. AP 생성 성공으로 실패 조건은 거짓이므로 C를 건너뛰고 D까지 출력해.", "concept": "if는 조건이 참일 때만 내부를 실행해. while(true)는 그 자리에서 계속 반복하므로 뒤의 코드가 실행되지 않아. 경고를 출력하는 것만으로는 반복이 생기지 않아.", "topic": "경고와 실행 중단"}, {"stem": "보드 A의 다음 코드에서 (가)~(다)에 들어갈 함수를 순서대로 고른 것은?", "code": "if (Udp.(가)() > 0) {\n  int n = Udp.(나)(buf, 63);\n  // 수신 내용 처리 후 reply 생성\n  Udp.beginPacket(Udp.remoteIP(), Udp.remotePort());\n  Udp.print(reply);\n  Udp.(다)();\n}", "box": "", "kind": "코드 해석", "answer": 2, "choices": ["read → parsePacket → endPacket", "parsePacket → read → beginPacket", "parsePacket → read → endPacket", "begin → read → endPacket", "parsePacket → print → endPacket"], "err": ["수신 순서가 뒤집혔어. buf와 63을 넘겨 실제 데이터를 복사할 함수가 read야.", "beginPacket은 이미 목적지를 지정할 때 호출했어. 마지막에는 작성한 내용을 전송해야 해.", "", "begin은 수신 포트를 열 때 써. 반복하면서 패킷 도착 여부를 확인하는 함수와 달라.", "print는 보낼 패킷에 내용을 써. (나)는 받은 내용을 buf에 저장해야 해."], "hint": "크기 확인과 실제 데이터 복사를 나눠 생각해 봐.", "why": "(가)는 도착 여부를 검사하므로 parsePacket, (나)는 배열과 최대 길이를 받으므로 read야. print로 응답을 작성한 다음 endPacket으로 전송해.", "concept": "수신할 때는 parsePacket으로 패킷의 크기를 확인하고 read로 내용을 배열에 옮겨. 송신할 때는 목적지 설정, 내용 작성, 전송의 세 단계를 거쳐.", "topic": "UDP 처리 순서"}, {"stem": "스위치를 한 번 누르고 있는 동안 내장 LED가 여러 번 반전되었다. 다음 코드에서 원인을 제거할 수정으로 가장 적절한 것은? 단, D2는 내부 풀업이며 채터링은 없다.", "code": "int now = digitalRead(2);\nif (now == LOW) sendCommand(\"TOGGLE\");\nprev = now;", "box": "prev의 초깃값은 HIGH이다.", "kind": "코드 해석", "answer": 3, "choices": ["전송 직후 delay(50)을 추가한다.", "prev = now를 if문 앞으로 옮긴다.", "조건을 prev != now로 바꾼다.", "조건을 prev == HIGH && now == LOW로 바꾼다.", "조건을 now == HIGH로 바꾼다."], "err": ["전송 사이의 간격만 길어져. 50ms보다 오래 누르면 다시 명령을 보내게 돼.", "현재 조건식은 prev를 사용하지 않아. 대입 위치만 바꾸면 동작도 그대로야.", "누를 때와 뗄 때 두 번 반전돼. 한 번 눌렀다 떼면 원상태로 돌아와.", "", "버튼을 뗀 동안 계속 전송하게 돼. 반복의 원인은 그대로야."], "hint": "loop가 한 번 돌 때마다 조건을 새로 검사해.", "why": "직전 HIGH와 현재 LOW를 함께 검사하면 첫 반복에서만 전송해. 그 뒤 prev가 LOW로 갱신돼서 계속 누르고 있어도 다시 보내지 않아.", "concept": "누르고 있는 상태는 여러 번 관찰할 수 있지만, 누르기 시작하는 변화는 한 번만 발생해. TOGGLE은 받을 때마다 현재 LED 상태를 뒤집으므로 둘을 구분해야 해.", "topic": "버튼 입력 처리"}, {"stem": "보드 B에서 다음 코드를 실행하였다. TOGGLE 명령을 전송하는 시각을 모두 고른 것은?", "code": "if (reading != lastButton && t - lastDebounce > 50) {\n  lastDebounce = t;\n  if (reading == LOW) sendCommand(\"TOGGLE\");\n  lastButton = reading;\n}", "box": "초깃값은 lastButton = HIGH, lastDebounce = 0이다.\n(시각 ms, 입력) 순서로 아래 네 번만 검사한다.\n(50, LOW) → (60, LOW) → (120, HIGH) → (180, LOW)", "kind": "코드 해석", "answer": 4, "choices": ["50ms, 180ms", "60ms, 120ms, 180ms", "60ms만", "180ms만", "60ms, 180ms"], "err": ["첫 비교는 50 > 50이므로 거짓이야. 50ms에 lastButton도 바뀌지 않아.", "120ms에는 바깥 조건만 참이야. HIGH여서 안쪽의 전송 조건은 거짓이야.", "120ms에 전송하지 않아도 lastButton은 HIGH로 갱신돼. 그래서 180ms에 다시 누른 걸 알아차려.", "50ms 입력이 무시되면 직전 상태는 여전히 HIGH야. 60ms의 LOW도 새로운 누름이야.", ""], "hint": "조건이 거짓이면 중괄호 안 변수도 갱신되지 않아.", "why": "50ms는 50 초과가 아니므로 무시해. 60ms에 첫 LOW를 인정하고 전송해. 120ms에는 HIGH를 기억만 해. 180ms에는 60ms가 지났고 LOW로 바뀌어 다시 전송해.", "concept": "기계식 버튼의 접점이 튀면 한 번 눌러도 입력이 빠르게 바뀔 수 있어. 이 코드는 마지막으로 인정한 변화에서 50ms가 넘고 상태가 달라야 새 변화를 인정해.", "topic": "디바운싱"}, {"stem": "다음 코드에서 전송되는 PWM 값을 순서대로 나열한 것은? 각 검사 사이의 시간은 충분하다.", "code": "if (abs(pwm - lastPwm) >= 3) {\n  lastPwm = pwm;\n  sendCommand(\"PWM:\" + String(pwm));\n}", "box": "lastPwm의 초깃값은 100이다.\npwm 입력 순서  102 → 103 → 101 → 100 → 97", "kind": "코드 해석", "answer": 1, "choices": ["103 → 97", "103 → 100 → 97", "103만", "97만", "102 → 103 → 101 → 100 → 97"], "err": ["101이 무시된 뒤 기준은 여전히 103이야. 100과의 차이도 정확히 3이야.", "", "abs는 음수도 양의 크기로 바꿔. 100−103과 97−100의 절댓값도 3이야.", "매번 측정값을 저장하면 이런 결과가 나와. 실제로는 102에서 기준값을 바꾸지 않아.", "값이 달라지는 것만으로는 부족해. 102와 101은 각각 기준과 2밖에 차이가 안 나."], "hint": "명령을 보내지 않은 경우에는 기준값도 바뀌지 않아.", "why": "102는 차이 2로 무시해. 103은 차이 3이라 보내고 기준을 103으로 바꿔. 101은 차이 2로 무시해. 100과 97은 각각 직전 전송값보다 3 작아서 둘 다 보내.", "concept": "lastPwm은 직전에 측정한 값과 다를 수 있어. 대입문이 if 안에 있으므로 전송할 때만 기준값이 바뀌어. abs 덕분에 감소한 값도 검사해.", "topic": "마지막 전송값"}, {"stem": "가변저항을 돌려도 외부 LED가 계속 같은 밝기로 켜져 있다. 아래 실습 기록에 따라 코드의 의도대로 밝기를 조절하기 위한 수정은?", "code": "// 보드 A\nanalogWrite(9, value);", "box": "수신 기록  PWM:0 → PWM:128 → PWM:255\n실제 배선  5V → 저항 → 외부 LED → GND\n내장 LED는 TOGGLE 명령에 정상 반응한다.", "kind": "코드 해석", "answer": 2, "choices": ["analogWrite(9, value)를 digitalWrite(9, value)로 바꾼다.", "저항의 5V 쪽 선을 D13으로 옮긴다.", "저항의 5V 쪽 선을 D9로 옮긴다.", "보드 B에서 가변저항의 양 끝을 바꾼다.", "보드 A의 수신 포트를 4211로 바꾼다."], "err": ["D9에 연결돼 있지 않은 문제는 여전해. digitalWrite로는 중간 듀티비도 지정할 수 없어.", "D13은 ON, OFF, TOGGLE에 반응해. 이 코드의 밝기 값은 D9에 출력돼.", "", "가변저항의 증가 방향만 바뀌어. 이미 서로 다른 값이 A에 도착하고 있어.", "통신은 이미 정상이고 B는 4210을 목적지로 사용해. A만 바꾸면 명령 수신까지 끊어져."], "hint": "PWM을 출력하는 핀이 실제 LED 회로에 포함되어 있을까?", "why": "수신 기록이 변하므로 명령은 도착했어. 현재 LED는 고정된 5V에서 전원을 받아. 저항의 5V 쪽을 D9로 옮기면 D9의 PWM이 LED에 적용돼.", "concept": "코드는 D9의 HIGH 시간 비율을 바꿔. LED에 흐르는 전류가 그 핀의 영향을 받아야 밝기도 달라져. 전류 제한용 저항은 계속 직렬로 연결해 둬야 해.", "topic": "배선과 출력 핀"}, {"stem": "아래에 제시된 함수만을 기준으로 \"PWM:128\"을 처리한 결과는? D9의 PWM 값은 처음에 0이다.", "code": "String handleCommand(String cmd) {\n  if (cmd.startsWith(\"PWM:\")) {\n    int v = cmd.substring(4).toInt();\n    analogWrite(9, constrain(v, 0, 255));\n  }\n  if (cmd == \"PING\") return \"OK:PONG\";\n  return \"ERR:UNKNOWN_CMD\";\n}", "box": "", "kind": "코드 해석", "answer": 0, "choices": ["128, ERR:UNKNOWN_CMD", "0, ERR:UNKNOWN_CMD", "0, OK:PWM=128", "128, OK:PONG", "128, OK:PWM=128"], "err": ["", "오류 문자열을 반환한다고 앞에서 실행한 출력이 취소되지는 않아.", "첫 조건이 참이라 출력은 바뀌어. 반면 성공 응답은 이 함수 어디에도 작성돼 있지 않아.", "두 번째 조건은 명령 전체가 PING일 때만 참이야. PWM:128과는 달라.", "통신 규칙표대로라면 맞는 응답이지만 제시된 코드에는 그 문자열을 반환하는 줄이 없어."], "hint": "첫 번째 if의 닫는 중괄호 뒤에 실행할 문장이 남았는지 봐.", "why": "128을 D9에 출력한 후 첫 번째 if를 빠져나와. PING은 아니므로 마지막 오류 문자열을 반환해. PDF 12쪽 그림과 같은 흐름이야. 실습 파일에는 PWM 성공 응답을 반환하는 줄이 추가돼 있어.", "concept": "if 블록이 끝나도 함수는 계속 실행돼. 핀에 값을 쓰는 analogWrite와 호출자에게 문자열을 돌려주는 return은 별개의 동작이야.", "topic": "함수 실행과 반환"}, {"stem": "수신기에서 다음과 같이 코드를 수정했다. 초기 ledState가 false일 때 LED_ON, TOGGLE을 차례로 실행한 직후의 실제 LED 상태는?", "code": "if (cmd == \"LED_ON\") {\n  digitalWrite(13, HIGH);\n} else if (cmd == \"TOGGLE\") {\n  ledState = !ledState;\n  digitalWrite(13, ledState ? HIGH : LOW);\n}", "box": "단, ledState는 명령 사이에 유지된다.", "kind": "코드 해석", "answer": 2, "choices": ["켜짐 → 점멸", "꺼짐 → 꺼짐", "켜짐 → 켜짐", "켜짐 → 꺼짐", "꺼짐 → 켜짐"], "err": ["TOGGLE은 한 명령에 한 번 계산해. 일정 시간마다 반복해서 켜고 끄는 코드는 없어.", "초깃값이 두 출력의 값을 결정하지 않아. 첫 줄에서 켜지고, 다음에는 !false가 true가 돼.", "", "정상 실습 코드의 결과야. 여기서는 LED_ON에 상태 변수를 갱신하는 줄이 빠졌어.", "변수가 false여도 첫 번째 digitalWrite가 직접 HIGH를 출력하므로 LED는 켜져."], "hint": "digitalWrite가 ledState 변수에도 값을 대입하는지 확인해 봐.", "why": "LED_ON이 D13만 켜서 변수는 여전히 false야. TOGGLE은 false를 true로 바꾸고 HIGH를 출력해. 정상 동작을 원하면 LED_ON 블록에 ledState = true를 추가해야 해.", "concept": "출력 핀의 전기적 상태와 프로그램 변수는 따로 관리돼. 변수에 직접 대입해야 다음 명령이 이전 상태를 정확히 기억할 수 있어.", "topic": "상태 변수와 출력"}, {"stem": "보드 B의 시리얼 모니터에서 다음 세 줄을 순서대로 입력하였다. 실제 전송 횟수와 보드 A의 응답 순서가 옳은 것은?", "code": "String line = Serial.readStringUntil('\\n');\nline.trim();\nif (line.length() > 0) sendCommand(line);", "box": "첫째 줄 \"   \"   둘째 줄 \" PING \"   셋째 줄 \"ping\"\n각 줄 끝에 줄바꿈을 입력한다. A는 대소문자를 구별하며 전송 손실은 없다.", "kind": "코드 해석", "answer": 0, "choices": ["2회, OK:PONG → ERR:UNKNOWN_CMD", "1회, OK:PONG", "2회, ERR:UNKNOWN_CMD → OK:PONG", "2회, OK:PONG → OK:PONG", "3회, ERR:UNKNOWN_CMD → OK:PONG → ERR:UNKNOWN_CMD"], "err": ["", "B는 소문자 명령을 걸러 내지 않아. ping도 길이가 4라서 전송해.", "공백이 있는 대문자 PING은 정리한 뒤 정상 처리돼. 오류가 되는 쪽은 마지막 소문자야.", "trim으로 소문자가 대문자로 변하지는 않아. 마지막 명령의 비교 결과는 거짓이야.", "첫째 줄의 공백은 모두 사라져. 길이가 0인 줄은 A로 전송되지 않아."], "hint": "전송 여부를 결정하는 보드와 명령의 뜻을 판단하는 보드를 구분해 봐.", "why": "첫 줄은 공백을 없애면 길이 0이라 건너뛰어. 둘째 줄은 PING이 되어 OK:PONG을 받아. 셋째 줄도 보내지만 소문자라 오류 응답을 받아.", "concept": "B는 양끝 공백을 지운 뒤 문자열 길이만 검사해. 명령 목록에 있는지는 A가 검사해. 그래서 잘못된 문자열도 길이가 있으면 전송될 수 있어.", "topic": "빈 문자열과 명령 비교"}, {"stem": "보드 A에서 AP 생성에 성공했지만 B는 접속 실패 메시지를 반복한다. <보기>에서 이 현상에 대한 설명으로 옳은 것만을 모두 고른 것은?", "code": "// 보드 B\nwhile (WiFi.begin(ssid, pass) != WL_CONNECTED) {\n  Serial.println(\"접속 실패\");\n  delay(3000);\n}\nUdp.begin(4211);", "box": "ㄱ. B가 지정한 SSID가 A의 이름과 같은지 확인한다.\nㄴ. 접속 실패 중에도 Udp.begin(4211)이 3초마다 실행된다.\nㄷ. 비밀번호가 다르면 WiFi 접속에 실패할 수 있다.", "kind": "코드 해석", "answer": 4, "choices": ["ㄱ만", "ㄱ, ㄴ", "ㄴ만", "ㄱ, ㄴ, ㄷ", "ㄱ, ㄷ"], "err": ["이름이 같아도 비밀번호가 다르면 인증에 실패할 수 있어. ㄷ도 맞아.", "ㄴ은 실행 위치를 잘못 봤어. 그리고 이름이 맞아도 비밀번호까지 확인해야 해.", "Udp.begin은 반복문 바깥에 있어. 반복되는 건 접속 시도와 실패 시 출력 및 대기야.", "ㄴ을 제외해야 해. delay가 반복된다고 해서 중괄호 밖의 줄까지 실행되지는 않아.", ""], "hint": "닫는 중괄호를 기준으로 반복되는 부분을 먼저 표시해 봐.", "why": "SSID와 비밀번호가 다르면 접속에 실패할 수 있어 ㄱ, ㄷ이 맞아. 실패 출력과 3초 대기만 반복되고 Udp.begin에는 아직 도달하지 않아.", "concept": "먼저 B가 네트워크 이름과 비밀번호로 WiFi에 접속해야 해. UDP 포트를 여는 줄은 접속 반복문을 통과한 다음에 있어.", "topic": "WiFi 접속과 UDP 준비"}, {"stem": "다음 실습에서 A가 LED_ON을 수신해 LED를 켰지만 B에는 응답이 표시되지 않았다. 이 사실만으로 내릴 수 있는 판단 중 가장 적절한 것은?", "code": "", "box": "A의 수신 기록에 LED_ON이 남았다.\nB에서는 정상적으로 명령을 보낸 뒤 응답을 기다렸다.\n통신 방식은 UDP이다.", "kind": "개념 적용", "answer": 3, "choices": ["A가 LED를 켰으므로 B도 응답 패킷을 수신한 것이 확실하다.", "응답 패킷이 무선 구간에서 손실된 것으로 원인이 확정된다.", "응답이 없으므로 LED_ON은 A에 도착하지 않았다.", "명령은 A에 도착했다. 응답 전송과 B의 수신 처리는 별도로 확인해야 한다.", "UDP가 자동으로 응답을 재전송하므로 기다리면 반드시 표시된다."], "err": ["LED를 켜는 단계는 응답을 전송하기 전이야. A의 실행만으로 B의 수신까지 확인할 수 없어.", "손실은 가능한 원인 중 하나야. 응답을 작성하는 코드나 B의 출력 처리 문제도 같은 증상을 만들 수 있어.", "A의 수신 기록과 LED 동작이 명령 도착의 직접적인 증거야.", "", "UDP 자체에는 전달을 보장하는 자동 재전송 기능이 없어."], "hint": "A가 명령을 받았다는 증거와 B가 답을 받았다는 증거를 구분해 봐.", "why": "기록으로 명령 도착과 LED 동작은 확인돼. 응답이 전송됐는지, 가는 중에 손실됐는지, B가 읽고 표시했는지는 각각 추가 확인이 필요해.", "concept": "UDP는 데이터의 도착을 보장하지 않아. 이 실습의 OK 문자열은 A가 프로그램에서 직접 만드는 별도의 응답 패킷이야.", "topic": "명령과 응답의 구분"}, {"stem": "다음 코드를 세 번 실행하였다. 전송한 PWM 명령 수와 보드 A의 최종 PWM 값은? 단, 각 명령은 모두 정상 처리된다.", "code": "int pwm = map(x, 0, 1023, 0, 255);\nif (abs(pwm - lastPwm) >= 3) {\n  lastPwm = pwm;\n  sendCommand(\"PWM:\" + String(pwm));\n}", "box": "초기 lastPwm과 보드 A의 PWM 값은 모두 0이다.\nx는 0 → 512 → 520 순이며 검사 시간 조건을 만족한다.", "kind": "코드 해석", "answer": 1, "choices": ["1회, 129", "1회, 127", "3회, 129", "2회, 130", "2회, 129"], "err": ["마지막 계산 결과가 A에 자동 반영되지는 않아. 한 번 전송된 값이 무엇인지 다시 확인해 봐.", "", "매 검사마다 보내지는 않아. 첫 번째와 세 번째는 모두 변화량 조건이 거짓이야.", "520의 변환값을 반올림하면 130이지만 map은 소수 부분을 버려. 129가 되면 전송 여부도 달라져.", "마지막 입력의 변환값 129는 맞지만 직전 전송값과 2만큼 달라. 전송 기준 3에 못 미쳐."], "hint": "세 입력을 PWM으로 바꾼 다음, 전송한 값에만 동그라미를 쳐 봐.", "why": "0은 차이 0이라 전송하지 않아. 512는 127로 바뀌어 한 번 전송해. 520×255÷1023은 129.62…라 129가 돼. 129−127＝2라 보내지 않으므로 A에는 127이 남아.", "concept": "B가 계산한 값은 전송 조건을 통과해야만 A에 반영돼. map은 정수 계산이고, 변화량을 비교할 기준은 마지막 전송값이야.", "topic": "입력부터 실제 출력까지"}],art={};
+const KEY='iot.seven-detail.20.v1',N=20, $=s=>document.getElementById(s),main=$('screen'),modal=$('modal');
+const ico={hint:'M9 18h6m-5 3h4M8 15a7 7 0 1 1 8 0v1H8z',tick:'M4 12l5 5L10 6',cross:'M6 6l12 12M18 6 6 18',zoom:'M17 10a7 7 0 1 0-14 0 7 7 0 1 0 14 0M15 15l6 6M7 10h6M10 7v6',save:'M5 3h11l5 5v12H3V3h2M8 3v6h8V3M8 10v-7h8v7',hintOpen:'M3 5h7l2 2 2-2h7v14h-7l-2 1-2-1H3zM12 7v13',list:'M3 5h1m4 0h13M3 12h1m4 0h13M3 19h1m4 0h13',disk:'M12 3v11m-5-5 5 5 5-5M4 14v6h16v-6'};
+const icon=k=>'<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="'+ico[k]+'"/></svg>';
+const btn=(a,t,c='',extra='')=>'<button type="button" data-do="'+a+'" class="'+c+'" '+extra+'>'+t+'</button>';
+const safe=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const empty=()=>({v:1,p:Array(N).fill(0),i:0,done:false,rev:[],pending:[],at:0,stamp:0});
+const valid=s=>!!s&&s.v===1&&Array.isArray(s.p)&&s.p.length===N&&s.p.every(a=>Number.isInteger(a)&&a>=0&&a<=6)&&Number.isInteger(s.i)&&s.i>=0&&s.i<N&&Array.isArray(s.pending)&&Array.isArray(s.rev)&&s.pending.every(i=>s.rev.includes(i))&&s.rev.length<=10&&s.rev.every(id=>Number.isInteger(id)&&id>=0&&id<N&&Math.floor(id/10)===Math.floor(s.i/10))&&new Set(s.rev).size===s.rev.length&&Number.isInteger(s.at)&&s.at>=0&&s.at<Math.max(1,s.rev.length)&&typeof s.done==='boolean'&&Number.isSafeInteger(s.stamp)&&s.stamp>=0;
+function readJSON(raw){try{const x=JSON.parse(raw);return valid(x)?x:null}catch{return null}}
+let s=empty(),hint=false,db=null,okLocal=false,okDB=false,busy=true,loaded=false,version=0;
+function readLocal(){try{return readJSON(localStorage.getItem(KEY))}catch{return null}}
+function localWrite(raw){try{localStorage.setItem(KEY,raw);return localStorage.getItem(KEY)===raw}catch{return false}}
+function openDB(){
+ return new Promise(resolve=>{
+  let t=setTimeout(()=>resolve(null),1600);
+  const end=o=>{clearTimeout(t);resolve(o)};
+  try{const req=indexedDB.open('iot-seven-detail-study-v1',1);
+  req.onupgradeneeded=()=>req.result.createObjectStore('state');
+  req.onblocked=req.onerror=()=>end(null);
+  req.onsuccess=()=>{db=req.result;db.onversionchange=()=>{db.close();db=null;okDB=false};
+   try{const r=db.transaction('state').objectStore('state').get(KEY);r.onsuccess=()=>end(readJSON(r.result));r.onerror=()=>end(null)}catch{end(null)}
+  }}catch{end(null)}
+ })
+}
+function dbWrite(raw){
+ if(!db)return Promise.resolve(false);
+ return new Promise(resolve=>{try{
+ const deadline=setTimeout(()=>resolve(false),2500);
+ const t=db.transaction('state','readwrite'),store=t.objectStore('state');
+ let same=false;store.put(raw,KEY);const verify=store.get(KEY);
+ verify.onsuccess=()=>same=verify.result===raw;
+ t.oncomplete=()=>{clearTimeout(deadline);resolve(same)};t.onabort=t.onerror=()=>{clearTimeout(deadline);resolve(false)}
+ }catch{resolve(false)}})
+}
+function fragilePreview(){
+ try{return window.self!==window.top||['blob:','data:','about:'].includes(window.location?.protocol)}catch{return true}
+}
+function storageUI(){
+ const limited=fragilePreview(),saved=okLocal||okDB;
+ const label=busy?'저장 중':!saved?'진도 보관':limited?'임시 저장':'저장됨';
+ $('save').innerHTML=icon(busy?'save':saved&&!limited?'tick':'disk')+label;
+ $('save').style.color=busy?'#546786':saved&&!limited?'#09664c':'#934414';
+ const alert=$('notice');alert.hidden=busy||saved&&(!limited||!total());
+ alert.innerHTML=alert.hidden?'':(saved?'미리보기를 닫으면 기록이 사라질 수 있어.':'여기서는 자동 저장이 안 돼.')+' '+btn('download','이어풀기 파일 받기')+btn('storage','코드 보기');
+
+}
+async function persist(touch=true){
+ if(touch)s.stamp=Math.max(Date.now(),s.stamp+1);
+ const raw=JSON.stringify(s),ticket=++version;
+ okDB=false;okLocal=localWrite(raw);busy=!okLocal&&!!db;storageUI();
+ const confirmed=await dbWrite(raw);if(ticket!==version)return;
+ okDB=confirmed;busy=false;storageUI()
+}
+const group=()=>Math.floor(s.i/10),ten=g=>Array.from({length:10},(_,j)=>g*10+j),review=()=>!!s.rev.length;
+const queue=()=>review()?s.rev:ten(group()),id=()=>review()?s.rev[s.at]:s.i,pos=()=>review()?s.at:s.i%10;
+const miss=i=>s.p[i]!==0&&s.p[i]!==bank[i].answer+1;
+const waiting=j=>review()&&s.pending.includes(j);
+const total=()=>s.p.filter(x=>x>0).length;
+function first(g){let l=ten(g);return l.find(x=>s.p[x]===0)??l[0]}
+function change(){hint=false;render();persist();window.scrollTo(0,0)}
+function updateProgress(){
+ $('total').textContent='5지선다 · '+total()+' / 20문제';
+ $('sets').innerHTML=icon('list')+'회차 선택';
+}
+function tip(){return '<div class="tiprow">'+btn('tip',icon('hint')+(hint?'힌트 접기':'힌트 보기'),'link','aria-expanded="'+hint+'"')+btn('reveal','정답 보기','muted')+'</div>'+(hint?'<div class="tip">'+safe(bank[id()].hint)+'</div>':'')}
+function showCode(code){
+ return '<pre>'+safe(code).replace(/(\b(?:void|int|if|else|float|HIGH|LOW|OUTPUT|INPUT_PULLUP)\b|_{3,})/g,w=>w[0]==='_'?'<em>'+w+'</em>':'<b>'+w+'</b>')+'</pre>'
+}
+function nextUnsolved(i){
+ for(let k=1;k<=N;k++){let j=(i+k)%N;if(!s.p[j])return j}
+ return -1
+}
+function render(){
+ updateProgress();
+ if(s.done){end();return}
+ const i=id(),q=bank[i],p=waiting(i)?0:s.p[i],answered=p!==0,yes=p===q.answer+1,last=pos()===queue().length-1;
+ const prog=queue().map((j,k)=>'<i class="'+(k===pos()?'current':s.p[j]?(miss(j)?'miss':'past'):'')+'"></i>').join('');
+ const label=review()?'오답 복습':(group()+1)+'회 예상 문제';
+ let html='<article><div class="row meta">'+btn('sets',label+' · '+q.kind+' · 10점')+'<span><b>'+(pos()+1)+'</b> / '+queue().length+'</span></div><div class="rail" aria-hidden="true">'+prog+'</div>';
+ html+='<h1>'+safe(q.stem)+'</h1>';
+ if(q.fig)html+=btn('zoom','<img alt="문제의 회로도" src="'+art[q.fig]+'"><span>'+icon('zoom')+'</span>','art','aria-label="회로도 확대"');
+ if(q.code)html+=showCode(q.code);
+ if(q.box)html+='<div class="box">'+(q.box.includes('ㄱ.')?'<b>〈보기〉</b>':'')+safe(q.box)+'</div>';
+ html+='<div class="opts">'+q.choices.map((op,k)=>{
+ const stat=answered?(k===q.answer?'win':k===p-1?'no':'else'):'';
+ return btn('a'+k,'<span class="letter">'+'①②③④⑤'[k]+'</span><span>'+safe(op)+'</span>'+(stat==='win'?icon('tick'):stat==='no'?icon('cross'):''),'opt '+stat,answered?'disabled':'')
+ }).join('')+'</div>';
+ if(answered){
+ const nums='①②③④⑤';
+ const msg=(yes?'정답  ':p===6?'정답 보기  ':'정답  ')+nums[q.answer]+' '+safe(q.choices[q.answer]);
+ const wrong=!yes&&p!==6;
+ const note=wrong?'<h3>내가 고른 '+nums[p-1]+' '+safe(q.choices[p-1])+'</h3><p class="my">'+safe(q.err[p-1])+'</p>':'';
+ const others=q.err.map((r,k)=>r&&k!==p-1?'<p>'+nums[k]+' '+safe(q.choices[k])+'<br>'+safe(r)+'</p>':'').join('');
+ const details='<h3>핵심 개념 · '+safe(q.topic)+'</h3><p>'+safe(q.concept)+'</p>';
+ html+='<div id="explain" class="explain '+(yes?'right':wrong?'wrong':'')+'" role="status"><strong>'+msg+'</strong>'+note+(yes?'':details)+'<h3>풀이</h3><p>'+safe(q.why)+'</p><details><summary>'+(yes?'핵심 개념과 오답 해설':'다른 보기 해설')+'</summary>'+(yes?details:'')+others+'</details></div>';
+ }else html+=tip();
+ html+='<footer>'+btn('prev','이전','prev',pos()===0?'disabled':'')+
+ (answered?btn('next',last?'결과 보기':'다음 문제','primary'):btn('skip','나중에 풀기','muted small'))+'</footer></article>';
+ main.innerHTML=html
+}
+function end(){
+ const g=group(),ids=queue(),correct=ids.filter(j=>s.p[j]&&!miss(j)).length,unresolved=ids.filter(j=>!s.p[j]||waiting(j)).length,errors=ids.filter(j=>miss(j)&&!waiting(j)).length;
+ const todo=nextUnsolved(s.i),allDone=total()===N;
+ let head=unresolved?'남은 문제도 풀어 볼까?':review()?'복습 완료':allDone?'20문제를 다 풀었어!':(g+1)+'회 완료';
+ let desc=[errors?'다시 볼 문제 '+errors+'개':'',unresolved?'남은 문제 '+unresolved+'개':''].filter(Boolean).join(' · ')||'이번 회차는 전부 맞혔어.';
+ const allCorrect=s.p.filter((p,i)=>p>0&&!miss(i)).length;
+ if(allDone&&!review())desc+=' 전체 정답은 '+allCorrect+'개야.';
+ main.innerHTML='<article><div id="end"><h1>'+head+'</h1><div class="score">'+(review()?correct+' / '+ids.length:correct*10+'점 / 100점')+'</div><p>'+desc+'</p><div class="endactions">'+(unresolved?btn('continue','이어서 풀기','primary'):todo!==-1?btn('continue',(Math.floor(todo/10)+1)+'회 시작','primary'):'')+(errors?btn('review','틀린 문제 다시 풀기','soft'):'')+(!unresolved&&todo===-1?btn('sets','전체 회차 보기','primary'):'')+'</div>'+btn('browse','풀이 다시 보기','link')+'</div></article>'
+}
+function pick(k){
+ if(s.done||(s.p[id()]&&!waiting(id())))return;
+ s.pending=s.pending.filter(j=>j!==id());s.p[id()]=k;hint=false;render();persist();
+ const e=$('explain');
+ if(e&&e.getBoundingClientRect().bottom>window.innerHeight-70)e.scrollIntoView({block:'start',behavior:'instant'});
+
+}
+function step(n){
+ if(s.done)return;
+ if(pos()+n<0)return;
+ if(pos()+n>=queue().length)s.done=true;
+ else if(review())s.at+=n;
+ else s.i+=n;
+ change()
+}
+function toSet(g,replay=false){
+ s.rev=[];s.pending=[];s.at=0;s.i=first(g);s.done=!replay&&ten(g).every(j=>!!s.p[j]);change()
+}
+function startReview(){
+ const l=queue().filter(j=>miss(j)&&!waiting(j));if(!l.length)return;
+ s.rev=l;s.at=0;s.done=false;
+ s.pending=l.slice();
+ change()
+}
+function show(title,html,cls=''){
+ modal.className=cls;
+ modal.innerHTML='<div class="row"><h2>'+title+'</h2>'+btn('close',icon('cross'),'close','aria-label="닫기"')+'</div>'+html;
+ if(!modal.open)modal.showModal()
+}
+function sets(){
+ let list='';
+ for(let i=0;i<2;i++){
+ const a=ten(i),n=a.filter(j=>s.p[j]).length,m=a.filter(miss).length;
+ list+=btn('g'+i,'<span>'+(i+1)+'회</span><span class="sub">'+(n===10?'완료':n+' / 10')+(m?' · 복습 '+m:'')+'</span>','setrow '+(i===group()?'active':''))
+ }
+ show('5지선다 모의고사','<p>회당 10문항 · 각 10점 · 총 100점<br>수업 자료를 바탕으로 만든 예상 문제야.</p>'+list+btn('storage',icon('save')+'진도 저장과 불러오기','link full small'))
+}
+
+const alpha='0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz';
+function codeFor(st){
+ let compact='';
+ for(let i=0;i<20;i+=2)compact+=alpha[st.p[i]*7+st.p[i+1]];
+ const c=Array.from(compact).reduce((sum,ch,j)=>sum+alpha.indexOf(ch)*(j+1),0)%62;
+ return "W-"+(compact+alpha[c]).match(/.{1,5}/g).join('-')
+}
+function parseCode(raw){
+ const a=raw.replace(/[-\s]/g,'');if(a.length!==12||a[0]!=="W")return;
+ const st=empty();
+ for(let i=0;i<10;i++){
+  const val=alpha.indexOf(a[i+1]);if(val<0||val>48)return;
+  st.p[i*2]=Math.floor(val/7);st.p[i*2+1]=val%7
+ }
+ if(codeFor(st).replace(/-/g,'')!==a)return;
+ const next=st.p.indexOf(0);st.i=next<0?19:next;st.done=next<0;return st
+}
+function storage(){
+ const ok=(okLocal||okDB)&&!fragilePreview();
+ show('내 진도','<p>'+(ok?'이 브라우저에 '+total()+'문제의 기록을 저장했어. 다음에도 같은 파일을 같은 브라우저에서 열어 줘.':'이 화면에서는 진도가 사라질 수 있어. 나가기 전에 아래 파일을 받아 두면 돼.')+'</p>'+
+ btn('download',icon('disk')+'이어풀기 파일 받기','primary full')+
+ '<p class="quiet">지금까지 푼 기록을 담은 파일이야. 다음에 받은 파일을 열면 이어서 풀 수 있어.</p><details'+(ok?'':' open')+'><summary>파일 대신 코드로 이어 풀기</summary><label for="outCode" class="quiet">내 진도 코드</label><input type="text" id="outCode" readonly value="'+codeFor(s)+'"><p class="quiet">이 코드를 복사해 두면 다른 기기에서도 풀던 기록을 불러올 수 있어.</p><label for="inCode" class="small">이전에 저장한 코드</label><input id="inCode" type="text" placeholder="진도 코드 붙여넣기" autocomplete="off" spellcheck="false">'+btn('import','기록 불러오기','soft full')+'<p class="quiet" id="msg" role="status"></p></details><hr>'+btn('reset','처음부터 다시 풀기','muted small full'));
+ $('outCode').addEventListener('click',e=>e.target.select());
+}
+function exportText(){
+ const copy=document.documentElement.cloneNode(true);
+ copy.querySelector('#checkpoint').textContent=JSON.stringify(s);
+ for(const sel of ['#modal','#screen','#notice','#total'])copy.querySelector(sel).innerHTML='';
+ copy.querySelector('#modal').removeAttribute('open');copy.querySelector('#notice').hidden=true;
+ return '<!doctype html>\n'+copy.outerHTML
+}
+function download(){
+ const url=URL.createObjectURL(new Blob([exportText()],{type:'text/html;charset=utf-8'}));
+ const a=document.createElement('a');a.href=url;a.download='IoT_7차시_이어풀기_'+total()+'문제.html';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)
+}
+let replacement=null;
+function command(a){
+ if(!loaded)return;
+ if(/^a[0-4]$/.test(a))return pick(Number(a[1])+1);
+ if(/^g[0-1]$/.test(a)){modal.close();return toSet(Number(a[1]))}
+ switch(a){
+ case 'tip':hint=!hint;render();break;
+ case 'prev':step(-1);break;
+ case 'next':case 'skip':step(1);break;
+ case 'reveal':pick(6);break;
+ case 'zoom':{
+  const key=bank[id()].fig;if(key)show('회로도','<div class="large"><img alt="확대한 회로도" class="'+(/^[a-z]/i.test(key)?'narrow':'')+'" src="'+art[key]+'"></div>','picture');break
+ }
+ case 'sets':sets();break;
+ case 'close':modal.close();break;
+ case 'review':startReview();break;
+ case 'browse':s.done=false;if(review())s.at=0;else s.i=group()*10;change();break;
+ case 'continue':{
+  const current=queue().find(j=>!s.p[j]||waiting(j));
+  const i=current===undefined?nextUnsolved(s.i):current;
+  if(i>=0){if(review()&&s.rev.includes(i)){s.at=s.rev.indexOf(i);s.done=false;change()}else toSet(Math.floor(i/10))}else sets();break
+ }
+ case 'storage':storage();break;
+ case 'download':download();break;
+ case 'import':{
+  let st=parseCode($('inCode').value);
+  if(!st){$('msg').textContent='코드를 확인해 줘. 마지막 한 글자까지 모두 붙여 넣어야 해.';return}
+  replacement=st;
+  show('이 진도로 이어 풀까?','<p>현재 기록 대신 코드에 담긴 '+st.p.filter(Boolean).length+'문제의 기록을 불러올게.</p><div class="row">'+btn('close','취소','muted')+btn('accept','불러오기','primary')+'</div>');break
+ }
+ case 'reset':replacement=empty();show('처음부터 다시 풀까?','<p>현재 저장한 20문제의 풀이 기록이 지워져.</p><div class="row">'+btn('close','취소','muted')+btn('accept','다시 시작','primary')+'</div>');break;
+ case 'accept':if(replacement){s=replacement;replacement=null;modal.close();change()}break;
+ }
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button[data-do]');if(b&&!b.disabled)command(b.dataset.do)});
+modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+document.addEventListener('keydown',e=>{
+ if(!loaded||modal.open||s.done||e.repeat||e.metaKey||e.altKey||e.ctrlKey||e.isComposing)return;
+ if(/^[12345]$/.test(e.key)){e.preventDefault();pick(+e.key)}
+ else if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}
+ else if(e.key==='ArrowRight'&&s.p[id()]&&!waiting(id())){e.preventDefault();step(1)}
+});
+window.addEventListener('storage',e=>{
+ if(e.key!==KEY||!loaded)return;const st=readJSON(e.newValue);
+ if(st&&st.stamp>s.stamp){s=st;hint=false;okLocal=true;storageUI();render()}
+});
+function bootState(stored,local,backup){
+ const arr=[stored,local,backup].filter(valid).sort((a,b)=>b.stamp-a.stamp);
+ return arr[0]||empty()
+}
+async function init(){
+ const snapshot=readJSON($('checkpoint').textContent),cached=await openDB();
+ s=bootState(cached,readLocal(),snapshot);
+ if(!s.done&&s.p[id()]&&!waiting(id())){
+   const next=queue().findIndex((j,k)=>k>pos()&&(!s.p[j]||waiting(j)));
+   if(next>=0){if(review())s.at=next;else s.i=group()*10+next}
+   else if(queue().every(j=>s.p[j]&&!waiting(j)))s.done=true;
+ }
+ loaded=true;render();await persist(false)
+}
+init()
+
+</script>
+</body></html>
