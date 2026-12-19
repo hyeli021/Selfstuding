@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f5f7fc">
+<title>시험 직전 · 10문제 · 5지선다 모의고사</title>
+<style>
+:root{font:16px/1.55 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;color:#172842;background:#f5f7fc;--blue:#254fb6;--pale:#e9efff;--line:#dae1ed;--muted:#576781;--green:#09664c;--red:#ae3d2c}
+*{box-sizing:border-box}body{margin:0;letter-spacing:-.02em;word-break:keep-all;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}h1,h2,p,pre{margin:0}
+button,a,input{font:inherit;letter-spacing:inherit;color:inherit;touch-action:manipulation}button,a.action{background:none;cursor:pointer;border:0;display:inline-flex;gap:7px;justify-content:center;align-items:center;padding:9px 12px;line-height:1.45;border-radius:12px;font-weight:600;text-decoration:none}
+button[disabled]{cursor:default}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #789bfe;outline-offset:3px}
+svg{width:19px;height:19px;flex:none}button.soft{background:var(--pale);color:var(--blue)}
+.primary,a.primary{background:var(--blue);color:white;min-width:118px;border-radius:24px;min-height:45px;padding:10px 21px}
+.muted{color:var(--muted)}.link{color:var(--blue)}.warn{color:#9a4615}.small{font-size:.88rem;font-weight:550}
+header,.row,footer,.tiprow,.tools{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{margin:0 auto;padding:22px 5px 19px}.brand{display:flex;align-items:center;gap:10px;font-weight:740;font-size:1.06rem}.icon{width:33px;height:33px;border-radius:11px;display:grid;place-items:center;background:#dee8ff;color:#1f47ac}.icon svg{width:23px;height:23px}
+#save{font-size:.88rem;padding:7px 8px;white-space:nowrap}#save .saved{color:var(--green)}.wrap{max-width:764px;padding:0 18px 36px;margin:0 auto}
+article{padding:26px 34px 24px;background:#fff;border-radius:24px;border:1px solid #e0e6ef;box-shadow:0 4px 15px #40547705}
+.meta{font-size:.95rem;color:var(--muted);font-weight:550}.meta button{padding:4px 0;color:var(--blue);font-size:.94rem;font-weight:650}.meta b{color:#1a2d4e;font-weight:750;font-variant-numeric:tabular-nums}
+.rail{display:flex;gap:4px;margin:12px 0 23px}.rail i{height:5px;border-radius:8px;flex:1;background:#e8edf5}.rail .past{background:#a9bef9}.rail .current{background:var(--blue)}.rail .miss{background:#f7af86}
+h1{font-size:1.37rem;letter-spacing:-.033em;line-height:1.5;font-weight:730;margin:0 0 17px}.art{display:flex;width:100%;padding:9px 12px;margin:0 auto 11px;border-radius:15px;background:#f3f7f9;position:relative;justify-content:center;align-items:center;border:1px solid #e7ecf2}
+.art img{display:block;max-height:166px;max-width:100%;width:auto;height:auto;object-fit:contain}.art span{position:absolute;right:5px;top:5px;color:var(--muted);padding:5px;border-radius:10px;background:#ffffffd9;display:inline-flex}.art span svg{width:16px;height:16px}
+pre{background:#f3f6fe;color:#173562;padding:15px 18px;border-radius:14px;font:500 .98rem/1.55 Menlo,Consolas,monospace;letter-spacing:-.04em;white-space:pre-wrap;word-break:normal;margin-bottom:14px;overflow-wrap:anywhere}
+pre b{color:#2954c8}pre em{font-weight:bold;color:#8b3aad;font-style:normal}
+.opts{display:grid;gap:10px;margin:18px 0 10px}
+.opt{display:flex;justify-content:flex-start;align-items:center;text-align:left;background:#fff;border:1.4px solid var(--line);min-height:57px;gap:14px;padding:12px 16px;border-radius:15px;font-weight:520;font-size:1.04rem}
+.opt .letter{width:30px;height:30px;display:grid;place-items:center;background:#eff2f8;color:#4b5973;flex:none;border-radius:50%;font-size:.9rem;font-weight:670;letter-spacing:0}.opt svg{margin-left:auto}
+.opt.win{color:var(--green);border-color:#59ad91;background:#edf9f2;font-weight:680}.opt.win .letter{color:white;background:#167758}.opt.no{color:var(--red);background:#fff4ee;border-color:#e08b70}.opt.no .letter{color:white;background:#b34b31}.opt.else{color:#63728a}
+.tiprow{min-height:46px;gap:3px}.tiprow button{font-size:.92rem;padding:10px 3px}
+.explain{margin:14px 0 0;padding:15px 18px;background:#f3f6fc;border-radius:14px;font-size:1rem;color:#304362;scroll-margin-top:15px}
+.explain strong{display:block;font-size:1.02rem;margin:0 0 3px;color:var(--blue)}.explain.right strong{color:var(--green)}.explain.wrong strong{color:var(--red)}
+.tip{padding:2px 4px 10px;color:var(--muted);font-size:.96rem}footer{margin-top:18px;border-top:1px solid #e7ecf3;padding-top:17px}.prev{padding-left:3px;color:var(--muted)}.prev:disabled{color:#a0aabd}
+.tools{gap:6px;font-size:.91rem;padding:7px 4px;color:var(--muted)}.tools button{font-weight:550;padding:9px 3px}.tools svg{width:16px;height:16px}.tools .detail{font-size:.84rem}
+#notice{margin:0 0 14px;padding:13px 17px;background:#fff4dd;border-radius:14px;color:#804611;font-size:.94rem}
+#notice button{padding:3px 6px;text-decoration:underline}
+dialog{padding:22px;border:1px solid var(--line);background:white;border-radius:22px;width:min(calc(100% - 24px),450px);margin:auto;color:inherit;max-height:90vh;max-height:90dvh}dialog::backdrop{background:#10234365}
+dialog h2{font-size:1.2rem}dialog p{margin:12px 0;color:var(--muted)}dialog .close{padding:7px}dialog .full{display:flex;width:100%;margin-top:12px}dialog .row b{font-size:1rem}
+.setrow{font-size:1rem;display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid var(--line);width:100%;padding:15px 16px;margin:10px 0}.setrow.active{border-color:#afc5ff;background:#f0f4ff;color:var(--blue)}
+.sub{font-size:.9rem;color:var(--muted);font-weight:500}dialog.picture{padding:12px;width:min(1100px,96%)}.large{overflow:auto;background:#f3f7f9;display:flex;margin-top:10px}.large img{margin:auto;width:100%;min-width:635px;max-width:1100px;object-fit:contain}.large img.narrow{min-width:330px;max-width:605px}
+#end{text-align:center;margin:24px 0 10px;padding:10px 0 15px}#end h1{font-size:1.45rem;margin:0 0 8px}#end .score{font-size:2.1rem;font-weight:800;margin:14px 0 5px;color:var(--blue)}#end p{color:var(--muted)}.endactions{display:flex;gap:10px;margin:25px 0 15px;flex-wrap:wrap;align-items:center;justify-content:center}
+input[type=text]{min-width:0;width:100%;display:block;border:1px solid #b5c2d8;border-radius:10px;padding:11px;margin-top:7px;font:15px/1.55 Menlo,monospace}summary{cursor:pointer;font-weight:650;color:var(--blue);margin-top:14px;font-size:.94rem}
+hr{border:0;border-top:1px solid var(--line);margin:17px 0}.origin{display:flex;align-items:center;gap:6px;margin-bottom:15px;font-weight:600;color:var(--gray)}.quiet{font-size:.88rem;color:var(--muted);margin-top:8px}
+[hidden]{display:none!important}
+@media(hover:hover){button:not(:disabled):hover{background:#edf2ff;color:#173e9a}button.opt:not(:disabled):hover{border-color:#7496e6;background:#f3f7ff}.primary:not(:disabled):hover{background:#153ea4;color:white}.art:hover{outline:2px solid #b5c8ed}}
+@media(max-width:600px){.wrap{padding:0 11px 18px}header{padding:14px 5px}.brand{font-size:.98rem;gap:7px}.icon{width:28px;height:28px}.icon svg{width:20px;height:20px}#save{padding:6px 0;gap:4px;font-size:.82rem}#save svg{width:16px;height:16px}article{padding:18px 16px 15px;border-radius:20px}.rail{margin:9px 0 17px;gap:3px}.meta,.meta button{font-size:.88rem}h1{font-size:1.16rem;margin-bottom:14px}.art{padding:8px 4px;margin-bottom:12px}.art img{max-height:138px}.art span{top:2px;right:2px;padding:3px}.art span svg{width:13px;height:13px}.opts{gap:8px;margin-top:14px}.opt{min-height:51px;gap:10px;font-size:1rem;padding:10px 12px}.opt .letter{height:27px;width:27px}.tiprow{min-height:42px}footer{padding-top:12px;margin-top:9px}.explain{padding:12px 14px;margin:12px 0 14px}.primary{min-height:43px}pre{font-size:.86rem;padding:12px 11px}.tools{font-size:.84rem}.tools .detail{font-size:.8rem}.tiprow button{font-size:.88rem}dialog{padding:18px}.endactions{flex-direction:column}.endactions button{width:100%}}
+@media(max-width:350px){.brand{font-size:.86rem}.icon{display:none}article{padding:14px}.tools .detail{display:none}.tools{justify-content:flex-end}}
+ .box{white-space:pre-wrap;line-height:1.7;padding:12px 16px;border:1px solid #ccd6e5;border-radius:12px;margin:10px 0 15px;font-size:.97rem;word-break:keep-all;overflow-wrap:anywhere}.box b{display:block;color:#465473;font-size:.86rem}.opt{min-height:46px;padding:8px 13px;line-height:1.45}.opts{gap:7px}.opt .letter{font:normal 1.26rem Arial,sans-serif;background:none;color:inherit;width:23px;height:26px}.rail{margin-bottom:14px}pre{font-size:clamp(.75rem,2vw,.94rem);line-height:1.5}h1{font-size:clamp(1.13rem,3vw,1.35rem);line-height:1.55}.explain small{margin-left:12px}  .explain{line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}.explain p{margin:4px 0 12px}.explain h3{font-size:.91rem;margin:14px 0 0;color:#234885}.explain.wrong{background:#f6f8fe}.explain .my{border-left:3px solid #ce6751;padding-left:12px;color:#893b2b}.explain details{margin-top:12px}.explain summary{cursor:pointer;font-size:.93rem}.explain strong{line-height:1.5}.explain summary+p{margin-top:10px}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style></head>
+<body>
+<div class="wrap">
+<header><div class="brand"><span class="icon"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" fill="none"><path d="M3 14h5V6h6v12h5v-8h2"/><circle cx="3" cy="14" r="1"/><circle cx="21" cy="10" r="1"/></svg></span>시험 직전 · 10문제</div><button class="muted" id="save" data-do="storage" aria-live="polite">저장 확인 중</button></header>
+<div id="notice" hidden></div>
+<main id="screen"><article>진도를 불러오고 있어요.<noscript>이 파일을 다운로드한 뒤 Safari 또는 Chrome에서 열어 주세요.</noscript></article></main>
+<div class="tools"><span class="detail" id="total"></span><button data-do="sets" id="sets">회차 선택</button></div>
+</div>
+<dialog id="modal"></dialog>
+<script type="application/json" id="checkpoint">null</script>
+<script>
+'use strict';
+const bank=[{"stem": "그림에서 A는 누르고 B는 뗐다. D2와 D3의 입력값을 순서대로 고르면?", "answer": 3, "choices": ["LOW, LOW", "LOW, HIGH", "HIGH, LOW", "HIGH, HIGH", "HIGH, 플로팅"], "topic": "풀업과 풀다운", "hint": "버튼이 닫히면 직접 연결된 쪽을 따라가.", "concept": "두 핀 모두 INPUT이야. A는 풀다운, B는 풀업이라 손을 뗐을 때 기본값이 달라.", "why": "A를 누르면 D2가 5 V에 직접 연결돼 HIGH야. B를 떼면 D3가 10 kΩ을 통해 5 V에 이어져 HIGH야.", "code": "", "box": "", "kind": "회로", "fig": "1", "err": ["A를 누르면 D2가 전원에 연결돼. B는 뗀 상태에서 전원 쪽 저항을 따라가.", "D3는 맞아. A를 눌러 D2와 5 V가 직접 이어진 걸 확인해 봐.", "D2는 맞아. B는 풀업이라 떼면 HIGH가 돼.", "", "D3는 10 kΩ을 통해 전원과 연결되어 플로팅이 생기지 않아."]}, {"stem": "그림의 합성저항과 300 Ω 가지의 전류를 순서대로 고르면?", "answer": 1, "choices": ["120 Ω, 100 mA", "120 Ω, 40 mA", "120 Ω, 60 mA", "500 Ω, 24 mA", "200 Ω, 40 mA"], "topic": "병렬회로", "hint": "Ω은 저항, mA는 전류야.", "concept": "병렬은 각 저항의 역수를 더한 뒤 다시 역수를 취해. 각 가지에는 전원 전압이 그대로 걸려.", "why": "1/200＋1/300＝5/600＝1/120이므로 합성저항은 120 Ω. 300 Ω 가지에는 12÷300＝0.04 A＝40 mA가 흘러. 100 mA는 전체 전류야.", "code": "", "box": "", "kind": "회로", "fig": "2", "err": ["100 mA는 12 V를 합성저항으로 나눈 전체 전류야.", "", "60 mA는 200 Ω 가지의 전류야.", "500 Ω은 직렬로 더한 값이야. 그림은 병렬이야.", "가지 전류는 맞아. 병렬 합성저항은 200 Ω보다도 작아."]}, {"stem": "가변저항 입력값이 512일 때 D11의 PWM 값은?", "answer": 4, "choices": ["127", "255", "512", "129", "128"], "topic": "ADC와 PWM", "hint": "D11에는 v를 그대로 쓰지 않아.", "concept": "map은 0~1023을 0~255로 비례 변환하고 소수를 버려.", "why": "512×255÷1023＝127.63…이므로 v는 127이야. D11에는 255−127＝128이 출력돼.", "code": "int v = map(analogRead(A0), 0, 1023, 0, 255);\nanalogWrite(9, v);\nanalogWrite(11, 255-v);", "box": "", "kind": "코드", "fig": "", "err": ["127은 D9의 값이야.", "255는 두 출력값의 합이야.", "512는 변환 전 입력값이야.", "255에서 127을 빼 봐.", ""]}, {"stem": "밝아져서 CdS가 30 kΩ에서 10 kΩ으로 바뀌었다. A0의 전압 변화는?", "answer": 0, "choices": ["1.25 V → 2.5 V", "3.75 V → 2.5 V", "2.5 V → 1.25 V", "2.5 V → 3.75 V", "5 V → 2.5 V"], "topic": "조도 센서", "hint": "분자에 들어갈 저항은 GND 쪽이야.", "concept": "중간점 전압은 전원 전압 × GND 쪽 저항 ÷ 전체 저항이야.", "why": "처음에는 5×10÷40＝1.25 V, 나중에는 5×10÷20＝2.5 V야. 5 V 쪽 CdS의 저항이 작아지면 입력 전압은 올라가.", "code": "", "box": "", "kind": "회로", "fig": "4", "err": ["", "CdS 양단의 전압을 계산했어. A0는 GND 기준이야.", "처음은 두 저항이 같지 않아.", "밝아진 후에는 두 저항이 같으므로 2.5 V야.", "처음에도 위쪽 저항에서 전압이 떨어져."]}, {"stem": "DHT11에 대한 설명 중 옳은 것만을 고르면?", "answer": 2, "choices": ["ㄱ만", "ㄴ만", "ㄱ, ㄷ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"], "topic": "DHT11", "hint": "40비트 중 처음 두 바이트는 습도야.", "concept": "수업용 단품은 DATA와 VCC 사이에 풀업 저항을 연결하고 NC는 비워 둬.", "why": "40비트는 습도 정수, 습도 소수, 온도 정수, 온도 소수, 체크섬 순서야. 온도 정수는 17~24번째 비트라 ㄴ은 틀려.", "code": "", "box": "ㄱ. 단품의 DATA와 VCC 사이에 풀업 저항을 연결한다.\nㄴ. 첫 8비트에 온도 정수가 들어 있다.\nㄷ. 마지막 8비트는 오류 확인용이다.", "kind": "개념", "fig": "", "err": ["마지막 체크섬에 대한 ㄷ도 맞아.", "첫 바이트에는 습도가 들어가.", "", "ㄴ의 온도와 습도 순서가 바뀌었어.", "ㄴ을 빼야 해. 온도 정수는 세 번째야."]}, {"stem": "R이 150 Ω일 때 전체 전류와 P의 전압을 고르면? 전압은 GND 기준이다.", "answer": 4, "choices": ["30 mA, 3 V", "40 mA, 6 V", "60 mA, 12 V", "120 mA, 6 V", "60 mA, 6 V"], "topic": "혼합회로", "hint": "오른쪽 두 저항부터 합쳐 봐.", "concept": "병렬 부분에서 역수의 합을 구하고 다시 역수를 취한 뒤 직렬 저항을 더해.", "why": "1/300＋1/150＝1/100이므로 병렬은 100 Ω. 전체는 200 Ω이야. 12÷200＝0.06 A＝60 mA이고, 앞쪽 100 Ω에 6 V가 걸려 P에는 6 V가 남아.", "code": "", "box": "", "kind": "회로", "fig": "6", "err": ["두 병렬 저항을 먼저 합쳐 봐.", "40 mA는 150 Ω 한 가지의 전류야.", "P 앞의 100 Ω에서 6 V가 떨어져.", "앞쪽 100 Ω도 포함해야 해.", ""]}, {"stem": "D2와 GND 사이에 버튼이 있다. 아래 입력을 한 번씩 읽으면 count의 최종값은?", "answer": 2, "choices": ["0", "1", "2", "3", "4"], "topic": "누르는 순간", "hint": "직전 값과 현재 값을 한 쌍씩 읽어 봐.", "concept": "내부 풀업에서 누르는 순간은 HIGH에서 LOW로 바뀔 때야. 누르고 있는 동안은 LOW가 반복돼.", "why": "두 번째와 다섯 번째만 HIGH에서 LOW로 바뀌어. 세 번째는 이전에도 LOW였으므로 증가하지 않아.", "code": "int now = digitalRead(2);\nif (prev == HIGH && now == LOW) count++;\nprev = now;", "box": "INPUT_PULLUP 사용. 처음 prev는 HIGH, count는 0이다.\n입력 순서   HIGH → LOW → LOW → HIGH → LOW", "kind": "코드", "fig": "", "err": ["첫 HIGH 다음의 LOW를 세어 봐.", "마지막 LOW도 직전 값은 HIGH야.", "", "LOW가 연속되면 두 번째엔 증가하지 않아.", "버튼을 놓는 변화는 세지 않아."]}, {"stem": "초음파의 Echo 유지 시간이 1,800 μs에서 1,200 μs로 줄었다. 물체가 센서에 가까워진 거리는?", "answer": 0, "choices": ["10.2 cm", "20.4 cm", "30.6 cm", "40.8 cm", "61.2 cm"], "topic": "초음파 거리", "hint": "두 시간의 차이를 먼저 계산해.", "concept": "Echo는 왕복 시간이라 음속을 곱한 후 2로 나눠.", "why": "시간 차는 600 μs야. 600×0.034÷2＝10.2 cm. 20.4 cm는 이동한 거리가 아니라 마지막 위치에서 센서까지의 거리야.", "code": "", "box": "음속은 0.034 cm/μs이고 물체는 센서를 향해 직선으로 움직인다.", "kind": "개념", "fig": "", "err": ["", "마지막 위치까지의 거리야.", "처음 위치까지의 거리야.", "마지막 왕복 거리야.", "처음 왕복 거리야."]}, {"stem": "A의 내장 LED는 처음 꺼져 있다. 명령 처리 후 내장 LED 상태와 D9의 PWM 값은?", "answer": 3, "choices": ["꺼짐, 0", "켜짐, 255", "켜짐, 44", "꺼짐, 255", "꺼짐, 44"], "topic": "무선 LED 제어", "hint": "D13과 D9의 상태를 따로 써 봐.", "concept": "LED_ON과 TOGGLE은 내장 LED를 바꾸고 PWM은 D9를 바꿔. PING은 응답만 보내.", "why": "내장 LED는 LED_ON으로 켜졌다가 TOGGLE로 꺼져. constrain은 300을 상한 255로 제한해. 256으로 나눈 나머지를 구하지 않아.", "code": "value = constrain(value, 0, 255);\nanalogWrite(9, value);", "box": "LED_ON → PWM:300 → TOGGLE → PING", "kind": "코드", "fig": "", "err": ["TOGGLE은 D9를 끄지 않아.", "TOGGLE이 내장 LED를 꺼.", "반전과 상한을 함께 확인해.", "", "constrain은 255에서 멈춰."]}, {"stem": "다음 실습 기록과 설명 중 옳은 것만 고르면?", "answer": 1, "choices": ["ㄱ만", "ㄱ, ㄴ", "ㄱ, ㄷ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"], "topic": "실습 오류 찾기", "hint": "Verify와 Upload의 차이, PIR의 감지 대상을 떠올려 봐.", "concept": "Verify는 컴파일만 검사해. PIR은 주변 적외선의 변화에 반응하고 PWM은 HIGH인 시간의 비율을 바꿔.", "why": "ㄱ은 Upload를 하지 않았고, ㄴ은 움직임이 없어 변화가 작아진 상황이야. ㄷ에서 PWM 128은 HIGH 전압을 낮추는 대신 켜진 시간 비율을 약 절반으로 만들어.", "code": "", "box": "ㄱ. Verify만 눌렀더니 보드가 이전 프로그램을 계속 실행했다.\nㄴ. 사람이 가만히 있으니 PIR의 출력이 LOW로 돌아갈 수 있었다.\nㄷ. PWM 128에서 LED가 어두워진 이유는 HIGH 전압 자체가 절반이 되었기 때문이다.", "kind": "개념", "fig": "", "err": ["ㄴ도 맞아. PIR은 정지한 사람을 놓칠 수 있어.", "", "ㄷ은 전압과 시간을 혼동했어.", "Verify는 업로드하지 않아. ㄱ도 맞아.", "ㄷ의 HIGH 전압은 유지돼."]}],art={"1": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0ODAiIGhlaWdodD0iMTUyIiB2aWV3Qm94PSIwIDAgNDgwIDE1MiI+PGcgc3Ryb2tlPSIjMjU0NDViIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSI+PHRleHQgeD0iMzEiIHk9IjQ2IiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+NSBWPC90ZXh0Pjx0ZXh0IHg9IjMxIiB5PSIxMjAiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj41IFY8L3RleHQ+PHRleHQgeD0iNDMwIiB5PSI0NiIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPkdORDwvdGV4dD48dGV4dCB4PSI0MzAiIHk9IjEyMCIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPkdORDwvdGV4dD48cGF0aCBkPSJNNTUgNDBIMTE4IE0xODIgNDBIMjg0IE0zNTYgNDBINDAzIE01NSAxMTRIMTE0IE0xODYgMTE0SDI4OCBNMzUyIDExNEg0MDMiLz48cGF0aCBkPSJNMTE0IDExNGg5bDUgLTggOSAxNiA5IC0xNiA5IDE2IDkgLTE2IDkgMTYgNCAtOGg5Ii8+PHRleHQgeD0iMTUwIiB5PSI5OCIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPjEwIGvOqTwvdGV4dD48cGF0aCBkPSJNMjg0IDQwaDlsNSAtOCA5IDE2IDkgLTE2IDkgMTYgOSAtMTYgOSAxNiA0IC04aDkiLz48dGV4dCB4PSIzMjAiIHk9IjI0IiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+MTAga86pPC90ZXh0PjxwYXRoIGQ9Ik0xMTggNDBsNTMgLTIwIi8+PGNpcmNsZSBjeD0iMTE4IiBjeT0iNDAiIHI9IjMiIGZpbGw9IiMyNTQ0NWIiLz48Y2lyY2xlIGN4PSIxODIiIGN5PSI0MCIgcj0iMyIgZmlsbD0iIzI1NDQ1YiIvPjxwYXRoIGQ9Ik0yODggMTE0bDUzIC0yMCIvPjxjaXJjbGUgY3g9IjI4OCIgY3k9IjExNCIgcj0iMyIgZmlsbD0iIzI1NDQ1YiIvPjxjaXJjbGUgY3g9IjM1MiIgY3k9IjExNCIgcj0iMyIgZmlsbD0iIzI1NDQ1YiIvPjxjaXJjbGUgY3g9IjIzNSIgY3k9IjQwIiByPSIzIiBmaWxsPSIjMjU0NDViIi8+PGNpcmNsZSBjeD0iMjM1IiBjeT0iMTE0IiByPSIzIiBmaWxsPSIjMjU0NDViIi8+PHRleHQgeD0iMjM1IiB5PSIzMCIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPkQyPC90ZXh0Pjx0ZXh0IHg9IjIzNSIgeT0iMTA0IiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+RDM8L3RleHQ+PHRleHQgeD0iMTUwIiB5PSI2NiIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPkE8L3RleHQ+PHRleHQgeD0iMzIwIiB5PSIxNDAiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj5CPC90ZXh0PjwvZz48L3N2Zz4=", "2": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0ODAiIGhlaWdodD0iMTUyIiB2aWV3Qm94PSIwIDAgNDgwIDE1MiI+PGcgc3Ryb2tlPSIjMjU0NDViIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSI+PHBhdGggZD0iTTE5NCA0NEgxMzBWMTE2SDE5NCBNMjY2IDQ0SDM2MFYxMTZIMjY2IE0xMzAgODBINjAgTTM2MCA4MEg0MTgiLz48Y2lyY2xlIGN4PSIxMzAiIGN5PSI4MCIgcj0iMyIgZmlsbD0iIzI1NDQ1YiIvPjxjaXJjbGUgY3g9IjM2MCIgY3k9IjgwIiByPSIzIiBmaWxsPSIjMjU0NDViIi8+PHRleHQgeD0iMzUiIHk9Ijg2IiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+MTIgVjwvdGV4dD48dGV4dCB4PSI0NDAiIHk9Ijg2IiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+R05EPC90ZXh0PjxwYXRoIGQ9Ik0xOTQgNDRoOWw1IC04IDkgMTYgOSAtMTYgOSAxNiA5IC0xNiA5IDE2IDQgLThoOSIvPjx0ZXh0IHg9IjIzMCIgeT0iMjgiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj4yMDAgzqk8L3RleHQ+PHBhdGggZD0iTTE5NCAxMTZoOWw1IC04IDkgMTYgOSAtMTYgOSAxNiA5IC0xNiA5IDE2IDQgLThoOSIvPjx0ZXh0IHg9IjIzMCIgeT0iMTAwIiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+MzAwIM6pPC90ZXh0PjwvZz48L3N2Zz4=", "4": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0ODAiIGhlaWdodD0iMTM2IiB2aWV3Qm94PSIwIDAgNDgwIDEzNiI+PGcgc3Ryb2tlPSIjMjU0NDViIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSI+PHBhdGggZD0iTTY4IDY1SDExOSBNMTkxIDY1SDI4OSBNMzYxIDY1SDQwNSBNMjQwIDY1Vjk5Ii8+PGNpcmNsZSBjeD0iMjQwIiBjeT0iNjUiIHI9IjMiIGZpbGw9IiMyNTQ0NWIiLz48cGF0aCBkPSJNMTE5IDY1aDlsNSAtOCA5IDE2IDkgLTE2IDkgMTYgOSAtMTYgOSAxNiA0IC04aDkiLz48dGV4dCB4PSIxNTUiIHk9IjQ5IiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+Q2RTPC90ZXh0PjxwYXRoIGQ9Ik0yODkgNjVoOWw1IC04IDkgMTYgOSAtMTYgOSAxNiA5IC0xNiA5IDE2IDQgLThoOSIvPjx0ZXh0IHg9IjMyNSIgeT0iNDkiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj4xMCBrzqk8L3RleHQ+PHRleHQgeD0iNDIiIHk9IjcxIiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+NSBWPC90ZXh0Pjx0ZXh0IHg9IjQzMyIgeT0iNzEiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj5HTkQ8L3RleHQ+PHRleHQgeD0iMjQwIiB5PSIxMTkiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj5BMDwvdGV4dD48L2c+PC9zdmc+", "6": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0ODAiIGhlaWdodD0iMTUyIiB2aWV3Qm94PSIwIDAgNDgwIDE1MiI+PGcgc3Ryb2tlPSIjMjU0NDViIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSI+PHBhdGggZD0iTTU4IDg1SDg0IE0xNTYgODVIMjA4VjQ0SDI1OSBNMjA4IDg1VjEyM0gyNTkgTTMzMSA0NEgzOTBWMTIzSDMzMSBNMzkwIDg1SDQxNiIvPjxjaXJjbGUgY3g9IjIwOCIgY3k9Ijg1IiByPSIzIiBmaWxsPSIjMjU0NDViIi8+PGNpcmNsZSBjeD0iMzkwIiBjeT0iODUiIHI9IjMiIGZpbGw9IiMyNTQ0NWIiLz48cGF0aCBkPSJNODQgODVoOWw1IC04IDkgMTYgOSAtMTYgOSAxNiA5IC0xNiA5IDE2IDQgLThoOSIvPjx0ZXh0IHg9IjEyMCIgeT0iNjkiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj4xMDAgzqk8L3RleHQ+PHBhdGggZD0iTTI1OSA0NGg5bDUgLTggOSAxNiA5IC0xNiA5IDE2IDkgLTE2IDkgMTYgNCAtOGg5Ii8+PHRleHQgeD0iMjk1IiB5PSIyOCIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPjMwMCDOqTwvdGV4dD48cGF0aCBkPSJNMjU5IDEyM2g5bDUgLTggOSAxNiA5IC0xNiA5IDE2IDkgLTE2IDkgMTYgNCAtOGg5Ii8+PHRleHQgeD0iMjk1IiB5PSIxMDciIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj5SPC90ZXh0Pjx0ZXh0IHg9IjMzIiB5PSI5MSIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPjEyIFY8L3RleHQ+PHRleHQgeD0iNDQwIiB5PSI5MSIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPkdORDwvdGV4dD48dGV4dCB4PSIxOTEiIHk9IjcyIiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+UDwvdGV4dD48L2c+PC9zdmc+"};
+const KEY='iot.final10-v1.20.v1',N=10, $=s=>document.getElementById(s),main=$('screen'),modal=$('modal');
+const ico={hint:'M9 18h6m-5 3h4M8 15a7 7 0 1 1 8 0v1H8z',tick:'M4 12l5 5L10 6',cross:'M6 6l12 12M18 6 6 18',zoom:'M17 10a7 7 0 1 0-14 0 7 7 0 1 0 14 0M15 15l6 6M7 10h6M10 7v6',save:'M5 3h11l5 5v12H3V3h2M8 3v6h8V3M8 10v-7h8v7',hintOpen:'M3 5h7l2 2 2-2h7v14h-7l-2 1-2-1H3zM12 7v13',list:'M3 5h1m4 0h13M3 12h1m4 0h13M3 19h1m4 0h13',disk:'M12 3v11m-5-5 5 5 5-5M4 14v6h16v-6'};
+const icon=k=>'<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="'+ico[k]+'"/></svg>';
+const btn=(a,t,c='',extra='')=>'<button type="button" data-do="'+a+'" class="'+c+'" '+extra+'>'+t+'</button>';
+const safe=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const empty=()=>({v:1,p:Array(N).fill(0),i:0,done:false,rev:[],pending:[],at:0,stamp:0});
+const valid=s=>!!s&&s.v===1&&Array.isArray(s.p)&&s.p.length===N&&s.p.every(a=>Number.isInteger(a)&&a>=0&&a<=6)&&Number.isInteger(s.i)&&s.i>=0&&s.i<N&&Array.isArray(s.pending)&&Array.isArray(s.rev)&&s.pending.every(i=>s.rev.includes(i))&&s.rev.length<=10&&s.rev.every(id=>Number.isInteger(id)&&id>=0&&id<N&&Math.floor(id/10)===Math.floor(s.i/10))&&new Set(s.rev).size===s.rev.length&&Number.isInteger(s.at)&&s.at>=0&&s.at<Math.max(1,s.rev.length)&&typeof s.done==='boolean'&&Number.isSafeInteger(s.stamp)&&s.stamp>=0;
+function readJSON(raw){try{const x=JSON.parse(raw);return valid(x)?x:null}catch{return null}}
+let s=empty(),hint=false,db=null,okLocal=false,okDB=false,busy=true,loaded=false,version=0;
+function readLocal(){try{return readJSON(localStorage.getItem(KEY))}catch{return null}}
+function localWrite(raw){try{localStorage.setItem(KEY,raw);return localStorage.getItem(KEY)===raw}catch{return false}}
+function openDB(){
+ return new Promise(resolve=>{
+  let t=setTimeout(()=>resolve(null),1600);
+  const end=o=>{clearTimeout(t);resolve(o)};
+  try{const req=indexedDB.open('iot-final10-v1-study-v1',1);
+  req.onupgradeneeded=()=>req.result.createObjectStore('state');
+  req.onblocked=req.onerror=()=>end(null);
+  req.onsuccess=()=>{db=req.result;db.onversionchange=()=>{db.close();db=null;okDB=false};
+   try{const r=db.transaction('state').objectStore('state').get(KEY);r.onsuccess=()=>end(readJSON(r.result));r.onerror=()=>end(null)}catch{end(null)}
+  }}catch{end(null)}
+ })
+}
+function dbWrite(raw){
+ if(!db)return Promise.resolve(false);
+ return new Promise(resolve=>{try{
+ const deadline=setTimeout(()=>resolve(false),2500);
+ const t=db.transaction('state','readwrite'),store=t.objectStore('state');
+ let same=false;store.put(raw,KEY);const verify=store.get(KEY);
+ verify.onsuccess=()=>same=verify.result===raw;
+ t.oncomplete=()=>{clearTimeout(deadline);resolve(same)};t.onabort=t.onerror=()=>{clearTimeout(deadline);resolve(false)}
+ }catch{resolve(false)}})
+}
+function fragilePreview(){
+ try{return window.self!==window.top||['blob:','data:','about:'].includes(window.location?.protocol)}catch{return true}
+}
+function storageUI(){
+ const limited=fragilePreview(),saved=okLocal||okDB;
+ const label=busy?'저장 중':!saved?'진도 보관':limited?'임시 저장':'저장됨';
+ $('save').innerHTML=icon(busy?'save':saved&&!limited?'tick':'disk')+label;
+ $('save').style.color=busy?'#546786':saved&&!limited?'#09664c':'#934414';
+ const alert=$('notice');alert.hidden=busy||saved&&(!limited||!total());
+ alert.innerHTML=alert.hidden?'':(saved?'미리보기를 닫으면 기록이 사라질 수 있어.':'여기서는 자동 저장이 안 돼.')+' '+btn('download','이어풀기 파일 받기')+btn('storage','코드 보기');
+
+}
+async function persist(touch=true){
+ if(touch)s.stamp=Math.max(Date.now(),s.stamp+1);
+ const raw=JSON.stringify(s),ticket=++version;
+ okDB=false;okLocal=localWrite(raw);busy=!okLocal&&!!db;storageUI();
+ const confirmed=await dbWrite(raw);if(ticket!==version)return;
+ okDB=confirmed;busy=false;storageUI()
+}
+const group=()=>Math.floor(s.i/10),ten=g=>Array.from({length:10},(_,j)=>g*10+j),review=()=>!!s.rev.length;
+const queue=()=>review()?s.rev:ten(group()),id=()=>review()?s.rev[s.at]:s.i,pos=()=>review()?s.at:s.i%10;
+const miss=i=>s.p[i]!==0&&s.p[i]!==bank[i].answer+1;
+const waiting=j=>review()&&s.pending.includes(j);
+const total=()=>s.p.filter(x=>x>0).length;
+function first(g){let l=ten(g);return l.find(x=>s.p[x]===0)??l[0]}
+function change(){hint=false;render();persist();window.scrollTo(0,0)}
+function updateProgress(){
+ $('total').textContent='5지선다 · '+total()+' / 10문제';
+ $('sets').innerHTML=icon('list')+'회차 선택';
+}
+function tip(){return '<div class="tiprow">'+btn('tip',icon('hint')+(hint?'힌트 접기':'힌트 보기'),'link','aria-expanded="'+hint+'"')+btn('reveal','정답 보기','muted')+'</div>'+(hint?'<div class="tip">'+safe(bank[id()].hint)+'</div>':'')}
+function showCode(code){
+ return '<pre>'+safe(code).replace(/(\b(?:void|int|if|else|float|HIGH|LOW|OUTPUT|INPUT_PULLUP)\b|_{3,})/g,w=>w[0]==='_'?'<em>'+w+'</em>':'<b>'+w+'</b>')+'</pre>'
+}
+function nextUnsolved(i){
+ for(let k=1;k<=N;k++){let j=(i+k)%N;if(!s.p[j])return j}
+ return -1
+}
+function render(){
+ updateProgress();
+ if(s.done){end();return}
+ const i=id(),q=bank[i],p=waiting(i)?0:s.p[i],answered=p!==0,yes=p===q.answer+1,last=pos()===queue().length-1;
+ const prog=queue().map((j,k)=>'<i class="'+(k===pos()?'current':s.p[j]?(miss(j)?'miss':'past'):'')+'"></i>').join('');
+ const label=review()?'오답 복습':(group()+1)+'회 예상 문제';
+ let html='<article><div class="row meta">'+btn('sets',label+' · '+q.kind+' · 10점')+'<span><b>'+(pos()+1)+'</b> / '+queue().length+'</span></div><div class="rail" aria-hidden="true">'+prog+'</div>';
+ html+='<h1>'+safe(q.stem)+'</h1>';
+ if(q.fig)html+=btn('zoom','<img alt="문제의 회로도" src="'+art[q.fig]+'"><span>'+icon('zoom')+'</span>','art','aria-label="회로도 확대"');
+ if(q.code)html+=showCode(q.code);
+ if(q.box)html+='<div class="box">'+(q.box.includes('ㄱ.')?'<b>〈보기〉</b>':'')+safe(q.box)+'</div>';
+ html+='<div class="opts">'+q.choices.map((op,k)=>{
+ const stat=answered?(k===q.answer?'win':k===p-1?'no':'else'):'';
+ return btn('a'+k,'<span class="letter">'+'①②③④⑤'[k]+'</span><span>'+safe(op)+'</span>'+(stat==='win'?icon('tick'):stat==='no'?icon('cross'):''),'opt '+stat,answered?'disabled':'')
+ }).join('')+'</div>';
+ if(answered){
+ const nums='①②③④⑤';
+ const msg=(yes?'정답  ':p===6?'정답 보기  ':'정답  ')+nums[q.answer]+' '+safe(q.choices[q.answer]);
+ const wrong=!yes&&p!==6;
+ const note=wrong?'<h3>내가 고른 '+nums[p-1]+' '+safe(q.choices[p-1])+'</h3><p class="my">'+safe(q.err[p-1])+'</p>':'';
+ const others=q.err.map((r,k)=>r&&k!==p-1?'<p>'+nums[k]+' '+safe(q.choices[k])+'<br>'+safe(r)+'</p>':'').join('');
+ const details='<h3>핵심 개념 · '+safe(q.topic)+'</h3><p>'+safe(q.concept)+'</p>';
+ html+='<div id="explain" class="explain '+(yes?'right':wrong?'wrong':'')+'" role="status"><strong>'+msg+'</strong>'+note+(yes?'':details)+'<h3>풀이</h3><p>'+safe(q.why)+'</p><details><summary>'+(yes?'핵심 개념과 오답 해설':'다른 보기 해설')+'</summary>'+(yes?details:'')+others+'</details></div>';
+ }else html+=tip();
+ html+='<footer>'+btn('prev','이전','prev',pos()===0?'disabled':'')+
+ (answered?btn('next',last?'결과 보기':'다음 문제','primary'):btn('skip','나중에 풀기','muted small'))+'</footer></article>';
+ main.innerHTML=html
+}
+function end(){
+ const g=group(),ids=queue(),correct=ids.filter(j=>s.p[j]&&!miss(j)).length,unresolved=ids.filter(j=>!s.p[j]||waiting(j)).length,errors=ids.filter(j=>miss(j)&&!waiting(j)).length;
+ const todo=nextUnsolved(s.i),allDone=total()===N;
+ let head=unresolved?'남은 문제도 풀어 볼까?':review()?'복습 완료':allDone?'10문제를 다 풀었어!':(g+1)+'회 완료';
+ let desc=[errors?'다시 볼 문제 '+errors+'개':'',unresolved?'남은 문제 '+unresolved+'개':''].filter(Boolean).join(' · ')||'이번 회차는 전부 맞혔어.';
+ const allCorrect=s.p.filter((p,i)=>p>0&&!miss(i)).length;
+ if(allDone&&!review())desc+=' 전체 정답은 '+allCorrect+'개야.';
+ main.innerHTML='<article><div id="end"><h1>'+head+'</h1><div class="score">'+(review()?correct+' / '+ids.length:correct*10+'점 / 100점')+'</div><p>'+desc+'</p><div class="endactions">'+(unresolved?btn('continue','이어서 풀기','primary'):todo!==-1?btn('continue',(Math.floor(todo/10)+1)+'회 시작','primary'):'')+(errors?btn('review','틀린 문제 다시 풀기','soft'):'')+(!unresolved&&todo===-1?btn('sets','전체 회차 보기','primary'):'')+'</div>'+btn('browse','풀이 다시 보기','link')+'</div></article>'
+}
+function pick(k){
+ if(s.done||(s.p[id()]&&!waiting(id())))return;
+ s.pending=s.pending.filter(j=>j!==id());s.p[id()]=k;hint=false;render();persist();
+ const e=$('explain');
+ if(e&&e.getBoundingClientRect().bottom>window.innerHeight-70)e.scrollIntoView({block:'start',behavior:'instant'});
+
+}
+function step(n){
+ if(s.done)return;
+ if(pos()+n<0)return;
+ if(pos()+n>=queue().length)s.done=true;
+ else if(review())s.at+=n;
+ else s.i+=n;
+ change()
+}
+function toSet(g,replay=false){
+ s.rev=[];s.pending=[];s.at=0;s.i=first(g);s.done=!replay&&ten(g).every(j=>!!s.p[j]);change()
+}
+function startReview(){
+ const l=queue().filter(j=>miss(j)&&!waiting(j));if(!l.length)return;
+ s.rev=l;s.at=0;s.done=false;
+ s.pending=l.slice();
+ change()
+}
+function show(title,html,cls=''){
+ modal.className=cls;
+ modal.innerHTML='<div class="row"><h2>'+title+'</h2>'+btn('close',icon('cross'),'close','aria-label="닫기"')+'</div>'+html;
+ if(!modal.open)modal.showModal()
+}
+function sets(){
+ let list='';
+ for(let i=0;i<1;i++){
+ const a=ten(i),n=a.filter(j=>s.p[j]).length,m=a.filter(miss).length;
+ list+=btn('g'+i,'<span>'+(i+1)+'회</span><span class="sub">'+(n===10?'완료':n+' / 10')+(m?' · 복습 '+m:'')+'</span>','setrow '+(i===group()?'active':''))
+ }
+ show('5지선다 모의고사','<p>회당 10문항 · 각 10점 · 총 100점<br>수업 자료를 바탕으로 만든 예상 문제야.</p>'+list+btn('storage',icon('save')+'진도 저장과 불러오기','link full small'))
+}
+
+const alpha='0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz';
+function codeFor(st){
+ let compact='';
+ for(let i=0;i<10;i+=2)compact+=alpha[st.p[i]*7+st.p[i+1]];
+ const c=Array.from(compact).reduce((sum,ch,j)=>sum+alpha.indexOf(ch)*(j+1),0)%62;
+ return "Z-"+(compact+alpha[c]).match(/.{1,5}/g).join('-')
+}
+function parseCode(raw){
+ const a=raw.replace(/[-\s]/g,'');if(a.length!==7||a[0]!=="Z")return;
+ const st=empty();
+ for(let i=0;i<5;i++){
+  const val=alpha.indexOf(a[i+1]);if(val<0||val>48)return;
+  st.p[i*2]=Math.floor(val/7);st.p[i*2+1]=val%7
+ }
+ if(codeFor(st).replace(/-/g,'')!==a)return;
+ const next=st.p.indexOf(0);st.i=next<0?9:next;st.done=next<0;return st
+}
+function storage(){
+ const ok=(okLocal||okDB)&&!fragilePreview();
+ show('내 진도','<p>'+(ok?'이 브라우저에 '+total()+'문제의 기록을 저장했어. 다음에도 같은 파일을 같은 브라우저에서 열어 줘.':'이 화면에서는 진도가 사라질 수 있어. 나가기 전에 아래 파일을 받아 두면 돼.')+'</p>'+
+ btn('download',icon('disk')+'이어풀기 파일 받기','primary full')+
+ '<p class="quiet">지금까지 푼 기록을 담은 파일이야. 다음에 받은 파일을 열면 이어서 풀 수 있어.</p><details'+(ok?'':' open')+'><summary>파일 대신 코드로 이어 풀기</summary><label for="outCode" class="quiet">내 진도 코드</label><input type="text" id="outCode" readonly value="'+codeFor(s)+'"><p class="quiet">이 코드를 복사해 두면 다른 기기에서도 풀던 기록을 불러올 수 있어.</p><label for="inCode" class="small">이전에 저장한 코드</label><input id="inCode" type="text" placeholder="진도 코드 붙여넣기" autocomplete="off" spellcheck="false">'+btn('import','기록 불러오기','soft full')+'<p class="quiet" id="msg" role="status"></p></details><hr>'+btn('reset','처음부터 다시 풀기','muted small full'));
+ $('outCode').addEventListener('click',e=>e.target.select());
+}
+function exportText(){
+ const copy=document.documentElement.cloneNode(true);
+ copy.querySelector('#checkpoint').textContent=JSON.stringify(s);
+ for(const sel of ['#modal','#screen','#notice','#total'])copy.querySelector(sel).innerHTML='';
+ copy.querySelector('#modal').removeAttribute('open');copy.querySelector('#notice').hidden=true;
+ return '<!doctype html>\n'+copy.outerHTML
+}
+function download(){
+ const url=URL.createObjectURL(new Blob([exportText()],{type:'text/html;charset=utf-8'}));
+ const a=document.createElement('a');a.href=url;a.download='IoT_응용편_이어풀기_'+total()+'문제.html';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)
+}
+let replacement=null;
+function command(a){
+ if(!loaded)return;
+ if(/^a[0-4]$/.test(a))return pick(Number(a[1])+1);
+ if(/^g[0]$/.test(a)){modal.close();return toSet(Number(a[1]))}
+ switch(a){
+ case 'tip':hint=!hint;render();break;
+ case 'prev':step(-1);break;
+ case 'next':case 'skip':step(1);break;
+ case 'reveal':pick(6);break;
+ case 'zoom':{
+  const key=bank[id()].fig;if(key)show('회로도','<div class="large"><img alt="확대한 회로도" class="'+(/^[a-z]/i.test(key)?'narrow':'')+'" src="'+art[key]+'"></div>','picture');break
+ }
+ case 'sets':sets();break;
+ case 'close':modal.close();break;
+ case 'review':startReview();break;
+ case 'browse':s.done=false;if(review())s.at=0;else s.i=group()*10;change();break;
+ case 'continue':{
+  const current=queue().find(j=>!s.p[j]||waiting(j));
+  const i=current===undefined?nextUnsolved(s.i):current;
+  if(i>=0){if(review()&&s.rev.includes(i)){s.at=s.rev.indexOf(i);s.done=false;change()}else toSet(Math.floor(i/10))}else sets();break
+ }
+ case 'storage':storage();break;
+ case 'download':download();break;
+ case 'import':{
+  let st=parseCode($('inCode').value);
+  if(!st){$('msg').textContent='코드를 확인해 줘. 마지막 한 글자까지 모두 붙여 넣어야 해.';return}
+  replacement=st;
+  show('이 진도로 이어 풀까?','<p>현재 기록 대신 코드에 담긴 '+st.p.filter(Boolean).length+'문제의 기록을 불러올게.</p><div class="row">'+btn('close','취소','muted')+btn('accept','불러오기','primary')+'</div>');break
+ }
+ case 'reset':replacement=empty();show('처음부터 다시 풀까?','<p>현재 저장한 10문제의 풀이 기록이 지워져.</p><div class="row">'+btn('close','취소','muted')+btn('accept','다시 시작','primary')+'</div>');break;
+ case 'accept':if(replacement){s=replacement;replacement=null;modal.close();change()}break;
+ }
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button[data-do]');if(b&&!b.disabled)command(b.dataset.do)});
+modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+document.addEventListener('keydown',e=>{
+ if(!loaded||modal.open||s.done||e.repeat||e.metaKey||e.altKey||e.ctrlKey||e.isComposing)return;
+ if(/^[12345]$/.test(e.key)){e.preventDefault();pick(+e.key)}
+ else if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}
+ else if(e.key==='ArrowRight'&&s.p[id()]&&!waiting(id())){e.preventDefault();step(1)}
+});
+window.addEventListener('storage',e=>{
+ if(e.key!==KEY||!loaded)return;const st=readJSON(e.newValue);
+ if(st&&st.stamp>s.stamp){s=st;hint=false;okLocal=true;storageUI();render()}
+});
+function bootState(stored,local,backup){
+ const arr=[stored,local,backup].filter(valid).sort((a,b)=>b.stamp-a.stamp);
+ return arr[0]||empty()
+}
+async function init(){
+ const snapshot=readJSON($('checkpoint').textContent),cached=await openDB();
+ s=bootState(cached,readLocal(),snapshot);
+ if(!s.done&&s.p[id()]&&!waiting(id())){
+   const next=queue().findIndex((j,k)=>k>pos()&&(!s.p[j]||waiting(j)));
+   if(next>=0){if(review())s.at=next;else s.i=group()*10+next}
+   else if(queue().every(j=>s.p[j]&&!waiting(j)))s.done=true;
+ }
+ loaded=true;render();await persist(false)
+}
+init()
+
+</script>
+</body></html>
