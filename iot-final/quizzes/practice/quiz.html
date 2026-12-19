@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f5f7fc">
+<title>사물인터넷 · 전 범위 · 5지선다 모의고사</title>
+<style>
+:root{font:16px/1.55 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;color:#172842;background:#f5f7fc;--blue:#254fb6;--pale:#e9efff;--line:#dae1ed;--muted:#576781;--green:#09664c;--red:#ae3d2c}
+*{box-sizing:border-box}body{margin:0;letter-spacing:-.02em;word-break:keep-all;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}h1,h2,p,pre{margin:0}
+button,a,input{font:inherit;letter-spacing:inherit;color:inherit;touch-action:manipulation}button,a.action{background:none;cursor:pointer;border:0;display:inline-flex;gap:7px;justify-content:center;align-items:center;padding:9px 12px;line-height:1.45;border-radius:12px;font-weight:600;text-decoration:none}
+button[disabled]{cursor:default}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #789bfe;outline-offset:3px}
+svg{width:19px;height:19px;flex:none}button.soft{background:var(--pale);color:var(--blue)}
+.primary,a.primary{background:var(--blue);color:white;min-width:118px;border-radius:24px;min-height:45px;padding:10px 21px}
+.muted{color:var(--muted)}.link{color:var(--blue)}.warn{color:#9a4615}.small{font-size:.88rem;font-weight:550}
+header,.row,footer,.tiprow,.tools{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{margin:0 auto;padding:22px 5px 19px}.brand{display:flex;align-items:center;gap:10px;font-weight:740;font-size:1.06rem}.icon{width:33px;height:33px;border-radius:11px;display:grid;place-items:center;background:#dee8ff;color:#1f47ac}.icon svg{width:23px;height:23px}
+#save{font-size:.88rem;padding:7px 8px;white-space:nowrap}#save .saved{color:var(--green)}.wrap{max-width:764px;padding:0 18px 36px;margin:0 auto}
+article{padding:26px 34px 24px;background:#fff;border-radius:24px;border:1px solid #e0e6ef;box-shadow:0 4px 15px #40547705}
+.meta{font-size:.95rem;color:var(--muted);font-weight:550}.meta button{padding:4px 0;color:var(--blue);font-size:.94rem;font-weight:650}.meta b{color:#1a2d4e;font-weight:750;font-variant-numeric:tabular-nums}
+.rail{display:flex;gap:4px;margin:12px 0 23px}.rail i{height:5px;border-radius:8px;flex:1;background:#e8edf5}.rail .past{background:#a9bef9}.rail .current{background:var(--blue)}.rail .miss{background:#f7af86}
+h1{font-size:1.37rem;letter-spacing:-.033em;line-height:1.5;font-weight:730;margin:0 0 17px}.art{display:flex;width:100%;padding:9px 12px;margin:0 auto 11px;border-radius:15px;background:#f3f7f9;position:relative;justify-content:center;align-items:center;border:1px solid #e7ecf2}
+.art img{display:block;max-height:166px;max-width:100%;width:auto;height:auto;object-fit:contain}.art span{position:absolute;right:5px;top:5px;color:var(--muted);padding:5px;border-radius:10px;background:#ffffffd9;display:inline-flex}.art span svg{width:16px;height:16px}
+pre{background:#f3f6fe;color:#173562;padding:15px 18px;border-radius:14px;font:500 .98rem/1.55 Menlo,Consolas,monospace;letter-spacing:-.04em;white-space:pre-wrap;word-break:normal;margin-bottom:14px;overflow-wrap:anywhere}
+pre b{color:#2954c8}pre em{font-weight:bold;color:#8b3aad;font-style:normal}
+.opts{display:grid;gap:10px;margin:18px 0 10px}
+.opt{display:flex;justify-content:flex-start;align-items:center;text-align:left;background:#fff;border:1.4px solid var(--line);min-height:57px;gap:14px;padding:12px 16px;border-radius:15px;font-weight:520;font-size:1.04rem}
+.opt .letter{width:30px;height:30px;display:grid;place-items:center;background:#eff2f8;color:#4b5973;flex:none;border-radius:50%;font-size:.9rem;font-weight:670;letter-spacing:0}.opt svg{margin-left:auto}
+.opt.win{color:var(--green);border-color:#59ad91;background:#edf9f2;font-weight:680}.opt.win .letter{color:white;background:#167758}.opt.no{color:var(--red);background:#fff4ee;border-color:#e08b70}.opt.no .letter{color:white;background:#b34b31}.opt.else{color:#63728a}
+.tiprow{min-height:46px;gap:3px}.tiprow button{font-size:.92rem;padding:10px 3px}
+.explain{margin:14px 0 0;padding:15px 18px;background:#f3f6fc;border-radius:14px;font-size:1rem;color:#304362;scroll-margin-top:15px}
+.explain strong{display:block;font-size:1.02rem;margin:0 0 3px;color:var(--blue)}.explain.right strong{color:var(--green)}.explain.wrong strong{color:var(--red)}
+.tip{padding:2px 4px 10px;color:var(--muted);font-size:.96rem}footer{margin-top:18px;border-top:1px solid #e7ecf3;padding-top:17px}.prev{padding-left:3px;color:var(--muted)}.prev:disabled{color:#a0aabd}
+.tools{gap:6px;font-size:.91rem;padding:7px 4px;color:var(--muted)}.tools button{font-weight:550;padding:9px 3px}.tools svg{width:16px;height:16px}.tools .detail{font-size:.84rem}
+#notice{margin:0 0 14px;padding:13px 17px;background:#fff4dd;border-radius:14px;color:#804611;font-size:.94rem}
+#notice button{padding:3px 6px;text-decoration:underline}
+dialog{padding:22px;border:1px solid var(--line);background:white;border-radius:22px;width:min(calc(100% - 24px),450px);margin:auto;color:inherit;max-height:90vh;max-height:90dvh}dialog::backdrop{background:#10234365}
+dialog h2{font-size:1.2rem}dialog p{margin:12px 0;color:var(--muted)}dialog .close{padding:7px}dialog .full{display:flex;width:100%;margin-top:12px}dialog .row b{font-size:1rem}
+.setrow{font-size:1rem;display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid var(--line);width:100%;padding:15px 16px;margin:10px 0}.setrow.active{border-color:#afc5ff;background:#f0f4ff;color:var(--blue)}
+.sub{font-size:.9rem;color:var(--muted);font-weight:500}dialog.picture{padding:12px;width:min(1100px,96%)}.large{overflow:auto;background:#f3f7f9;display:flex;margin-top:10px}.large img{margin:auto;width:100%;min-width:635px;max-width:1100px;object-fit:contain}.large img.narrow{min-width:330px;max-width:605px}
+#end{text-align:center;margin:24px 0 10px;padding:10px 0 15px}#end h1{font-size:1.45rem;margin:0 0 8px}#end .score{font-size:2.1rem;font-weight:800;margin:14px 0 5px;color:var(--blue)}#end p{color:var(--muted)}.endactions{display:flex;gap:10px;margin:25px 0 15px;flex-wrap:wrap;align-items:center;justify-content:center}
+input[type=text]{min-width:0;width:100%;display:block;border:1px solid #b5c2d8;border-radius:10px;padding:11px;margin-top:7px;font:15px/1.55 Menlo,monospace}summary{cursor:pointer;font-weight:650;color:var(--blue);margin-top:14px;font-size:.94rem}
+hr{border:0;border-top:1px solid var(--line);margin:17px 0}.origin{display:flex;align-items:center;gap:6px;margin-bottom:15px;font-weight:600;color:var(--gray)}.quiet{font-size:.88rem;color:var(--muted);margin-top:8px}
+[hidden]{display:none!important}
+@media(hover:hover){button:not(:disabled):hover{background:#edf2ff;color:#173e9a}button.opt:not(:disabled):hover{border-color:#7496e6;background:#f3f7ff}.primary:not(:disabled):hover{background:#153ea4;color:white}.art:hover{outline:2px solid #b5c8ed}}
+@media(max-width:600px){.wrap{padding:0 11px 18px}header{padding:14px 5px}.brand{font-size:.98rem;gap:7px}.icon{width:28px;height:28px}.icon svg{width:20px;height:20px}#save{padding:6px 0;gap:4px;font-size:.82rem}#save svg{width:16px;height:16px}article{padding:18px 16px 15px;border-radius:20px}.rail{margin:9px 0 17px;gap:3px}.meta,.meta button{font-size:.88rem}h1{font-size:1.16rem;margin-bottom:14px}.art{padding:8px 4px;margin-bottom:12px}.art img{max-height:138px}.art span{top:2px;right:2px;padding:3px}.art span svg{width:13px;height:13px}.opts{gap:8px;margin-top:14px}.opt{min-height:51px;gap:10px;font-size:1rem;padding:10px 12px}.opt .letter{height:27px;width:27px}.tiprow{min-height:42px}footer{padding-top:12px;margin-top:9px}.explain{padding:12px 14px;margin:12px 0 14px}.primary{min-height:43px}pre{font-size:.86rem;padding:12px 11px}.tools{font-size:.84rem}.tools .detail{font-size:.8rem}.tiprow button{font-size:.88rem}dialog{padding:18px}.endactions{flex-direction:column}.endactions button{width:100%}}
+@media(max-width:350px){.brand{font-size:.86rem}.icon{display:none}article{padding:14px}.tools .detail{display:none}.tools{justify-content:flex-end}}
+ .box{white-space:pre-wrap;line-height:1.7;padding:12px 16px;border:1px solid #ccd6e5;border-radius:12px;margin:10px 0 15px;font-size:.97rem;word-break:keep-all;overflow-wrap:anywhere}.box b{display:block;color:#465473;font-size:.86rem}.opt{min-height:46px;padding:8px 13px;line-height:1.45}.opts{gap:7px}.opt .letter{font:normal 1.26rem Arial,sans-serif;background:none;color:inherit;width:23px;height:26px}.rail{margin-bottom:14px}pre{font-size:clamp(.75rem,2vw,.94rem);line-height:1.5}h1{font-size:clamp(1.13rem,3vw,1.35rem);line-height:1.55}.explain small{margin-left:12px}  .explain{line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}.explain p{margin:4px 0 12px}.explain h3{font-size:.91rem;margin:14px 0 0;color:#234885}.explain.wrong{background:#f6f8fe}.explain .my{border-left:3px solid #ce6751;padding-left:12px;color:#893b2b}.explain details{margin-top:12px}.explain summary{cursor:pointer;font-size:.93rem}.explain strong{line-height:1.5}.explain summary+p{margin-top:10px}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style></head>
+<body>
+<div class="wrap">
+<header><div class="brand"><span class="icon"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" fill="none"><path d="M3 14h5V6h6v12h5v-8h2"/><circle cx="3" cy="14" r="1"/><circle cx="21" cy="10" r="1"/></svg></span>사물인터넷 · 전 범위</div><button class="muted" id="save" data-do="storage" aria-live="polite">저장 확인 중</button></header>
+<div id="notice" hidden></div>
+<main id="screen"><article>진도를 불러오고 있어요.<noscript>이 파일을 다운로드한 뒤 Safari 또는 Chrome에서 열어 주세요.</noscript></article></main>
+<div class="tools"><span class="detail" id="total"></span><button data-do="sets" id="sets">회차 선택</button></div>
+</div>
+<dialog id="modal"></dialog>
+<script type="application/json" id="checkpoint">null</script>
+<script>
+'use strict';
+const bank=[{"fig": "1", "stem": "그림의 회로에 전원에서 공급되는 전류가 100 mA일 때, R₂의 저항값은?", "code": "", "box": "단, 전원 전압은 12 V로 일정하다.", "kind": "회로 해석", "answer": 3, "choices": ["300 Ω", "120 Ω", "180 Ω", "200 Ω", "600 Ω"], "err": ["두 가지가 모두 300 Ω이면 각각 40 mA가 흘러서 합계가 80 mA밖에 안 돼.", "12 V를 전체 전류로 나누면 두 저항을 합친 값이 나와. R₂ 하나의 값은 따로 구해야 해.", "300에서 120을 뺀 값이야. 병렬회로에서는 저항의 역수끼리 계산해야 해.", "", "이 경우 R₂에는 20 mA가 흘러. R₁의 40 mA를 더해도 60 mA야."], "hint": "전체 전류를 A로 바꾼 뒤 전체 저항부터 구해 봐.", "why": "합성 저항은 12÷0.1＝120 Ω이야. 1/120＝1/300＋1/R₂에서 1/R₂＝5/600−2/600＝3/600＝1/200이 돼. 마지막에 역수를 취하면 R₂＝200 Ω이야. 검산하면 40 mA＋60 mA＝100 mA야.", "concept": "병렬에서는 각 저항에 같은 전압이 걸려. 각 저항의 역수를 더한 값이 합성 저항의 역수야. 1 mA는 0.001 A이므로 100 mA는 0.1 A야.", "topic": "2차시 7~10쪽 · 병렬회로"}, {"fig": "", "stem": "다음 실습 결과를 만족하도록 (가), (나)에 들어갈 식을 순서대로 고른 것은?", "code": "int v = analogRead(A0);\nint x = map(v, 0, 1023, 0, 255);\nanalogWrite(9, (가));\nanalogWrite(11, (나));", "box": "A0가 0일 때 D9는 꺼지고 D11은 가장 밝다.\nA0가 1023일 때 D9는 가장 밝고 D11은 꺼진다.\n두 PWM 출력값의 합은 항상 255이다.", "kind": "코드 해석", "answer": 2, "choices": ["x, 256 - x", "255 - x, x", "x, 255 - x", "x, x", "x, 1023 - x"], "err": ["8비트는 총 256단계지만 값은 0에서 255까지야. 두 값의 합도 256이 돼.", "밝기가 반대로 움직이는 점은 맞지만 A0가 0일 때 D9가 가장 밝아져. 두 핀의 역할이 바뀌었어.", "", "두 LED가 같은 방향으로 밝아져. x가 0일 때 둘 다 꺼져.", "1023은 입력의 최댓값이야. x는 이미 PWM 범위로 바뀌었으므로 출력값의 합이 255여야 해."], "hint": "입력의 양 끝에서 x에 0과 255를 대입해 봐.", "why": "D9에는 x를 넣고 D11에는 255−x를 넣어. 예를 들어 x＝80이면 D9는 80, D11은 175라서 합이 255야. 양 끝에서도 조건이 맞아.", "concept": "x는 이미 0~255로 바뀐 밝기야. 두 출력의 합을 일정하게 만들려면 한쪽이 늘어나는 만큼 다른 쪽을 줄여야 해.", "topic": "4차시 14~15쪽 · LED 두 개 제어"}, {"fig": "3", "stem": "그림의 물음표 위치에 이상적인 계기를 연결했다. R에 15 mA가 흐르고 계기가 3.0 V를 표시한다. 측정한 물리량과 R의 값은?", "code": "", "box": "", "kind": "회로 해석", "answer": 4, "choices": ["전압, 0.2 Ω", "전류, 5 Ω", "전압, 2 kΩ", "전류, 200 Ω", "전압, 200 Ω"], "err": ["3을 15로 바로 나눴어. 15 mA를 0.015 A로 바꿔야 결과가 Ω으로 나와.", "15÷3은 전류를 전압으로 나눈 계산이야. 계기의 배선과 R＝V÷I의 순서를 확인해 봐.", "2 kΩ은 2,000 Ω이야. 이 값이면 3 V에서 전류가 1.5 mA밖에 흐르지 않아.", "저항 계산은 맞아. 계기가 R과 같은 양 끝에 연결됐고 표시 단위도 V이므로 전압 측정이야.", ""], "hint": "계기와 R의 양 끝이 각각 같은 점에 연결됐는지 봐.", "why": "그림에서 R과 계기는 두 끝을 공유하므로 병렬이야. 15 mA＝0.015 A로 바꾼 다음 R＝V÷I＝3.0÷0.015＝200 Ω을 구해.", "concept": "두 지점의 전위차를 재려면 측정 대상을 사이에 두고 양 끝에 전압계를 연결해. 전류계는 측정할 전류가 통과하도록 직렬로 연결해.", "topic": "1차시 14~15쪽 · 계기 연결과 단위"}, {"fig": "4", "stem": "그림의 회로를 내부 풀업 방식으로 바꾼 뒤에도 버튼을 누른 동안에만 LED가 켜지도록 하려 한다. 외부 저항을 제거한 뒤 필요한 수정을 모두 고른 것은?", "code": "pinMode(2, INPUT);\n// loop 안의 기존 코드\ndigitalWrite(13, digitalRead(2) == HIGH);", "box": "ㄱ. 스위치의 5 V 쪽을 GND로 옮긴다.\nㄴ. D2의 설정을 INPUT_PULLUP으로 변경한다.\nㄷ. 비교식의 HIGH를 LOW로 변경한다.\n단, D13은 HIGH일 때 켜진다.", "kind": "회로 해석", "answer": 1, "choices": ["ㄴ만", "ㄱ, ㄴ, ㄷ", "ㄱ, ㄴ", "ㄱ, ㄷ", "ㄴ, ㄷ"], "err": ["내부 풀업만 켜면 버튼 양쪽 상태가 모두 HIGH가 돼. 배선과 켜지는 조건도 같이 바꿔야 해.", "", "배선과 입력 설정은 맞지만 HIGH 비교를 그대로 두면 손을 뗐을 때 켜져.", "외부 저항을 없앤 상태에서 INPUT만 쓰면 버튼을 뗐을 때 전압을 정해 줄 연결이 없어.", "버튼이 5 V에 그대로 연결되면 눌러도 HIGH야. 누를 때 LOW가 될 경로가 필요해."], "hint": "버튼을 눌렀을 때 핀이 어디에 연결될지부터 결정해 봐.", "why": "내부 풀업을 켜고 버튼을 GND 쪽으로 바꾸면 누를 때 LOW가 돼. 이때 비교식이 참이 되도록 LOW와 비교해야 D13이 켜져. 세 가지가 모두 필요해.", "concept": "기존 풀다운은 저항이 GND로 이어져 평소 0이고 누르면 1이야. 내부 풀업은 보드 안의 저항이 전원 쪽에 연결돼 평소 1이고 누르면 0이 돼.", "topic": "6차시 13~16쪽 · 풀다운에서 풀업으로"}, {"fig": "", "stem": "다음 세 가지 장치에 사용할 센서를 (가)~(다) 순서로 바르게 짝지은 것은?", "code": "", "box": "(가) 사람이 복도를 지나갈 때 조명을 켠다.\n(나) 리모컨으로 TV의 채널을 변경한다.\n(다) 물체에 접촉하지 않고 표면 온도를 측정한다.\n단, 모두 적외선을 이용한다.", "kind": "개념 적용", "answer": 0, "choices": ["PIR → 적외선 수신 → 적외선 온도", "적외선 온도 → 적외선 수신 → PIR", "적외선 수신 → PIR → 적외선 온도", "적외선 수신 → 적외선 온도 → PIR", "PIR → 적외선 온도 → 적외선 수신"], "err": ["", "PIR은 움직임을 감지해 HIGH나 LOW를 출력해. 물체의 온도를 수치로 알려 주지는 않아.", "사람이 리모컨처럼 명령을 보내는 건 아니야. PIR이 사람의 이동을 감지하고 수신 센서가 리모컨 명령을 받아.", "리모컨 수신과 온도 측정에 쓰는 센서가 각각 (나), (다)에 와야 해.", "TV가 알아야 하는 정보는 온도가 아니라 리모컨이 보낸 신호야. (나)와 (다)가 바뀌었어."], "hint": "각 장치가 필요한 정보가 움직임, 명령, 온도 중 무엇인지 나눠 봐.", "why": "복도 조명에는 움직임을 알아내는 PIR, TV에는 명령을 받는 수신 센서, 비접촉 온도 측정에는 적외선 온도 센서를 써.", "concept": "PIR은 주변 적외선의 변화를 감지해. 적외선 수신 센서는 리모컨이 보낸 신호를 받고, 적외선 온도 센서는 물체가 방출하는 적외선으로 온도를 추정해.", "topic": "5차시 16~18쪽 · 적외선 센서 종류"}, {"fig": "6", "stem": "그림에서 가변저항의 이동 단자는 저항 구간의 정중앙에 있다. A0에 걸리는 전압과 코드가 출력하는 문자는?", "code": "int v = analogRead(A0);\nif (v >= 500) Serial.print(\"A\");\nelse Serial.print(\"B\");", "box": "양 끝 단자의 전압은 5 V와 0 V이다. 저항은 위치에 비례하고 ADC는 0–5 V를 0–1023으로 변환한다.", "kind": "회로 해석", "answer": 0, "choices": ["2.5 V, A", "2.5 V, B", "5 V, A", "1.25 V, B", "0 V, B"], "err": ["", "전압은 맞아. 조건문은 2.5를 500과 직접 비교하지 않고 ADC로 바꾼 약 512를 비교해.", "5 V는 양 끝 전체에 걸리는 전압이야. A0는 중앙에서 GND까지의 전압을 읽어.", "5 V를 두 번 절반으로 나눈 값이야. 두 저항 구간이 같으므로 한 번만 반으로 나눠.", "가운데 단자가 GND 쪽 끝까지 이동했을 때의 결과야. 지금은 정확히 중앙에 있어."], "hint": "이동 단자가 읽는 전압과 그 전압을 변환한 정숫값을 구분해 봐.", "why": "두 저항 구간이 같으므로 A0는 5 V의 절반인 2.5 V야. 읽은 값은 약 511~512라서 500 이상이야. 따라서 A를 출력해.", "concept": "가변저항의 가운데 단자는 두 끝 사이의 전압을 나누어 읽어. analogRead는 그 전압을 10비트 숫자로 바꿔 줘. 코드의 500은 전압이 아니라 변환한 수치야.", "topic": "4차시 3~10쪽 · 가변저항과 ADC"}, {"fig": "", "stem": "DHT11과 가변저항의 측정 방식에 관하여 옳은 것만을 모두 고른 것은?", "code": "", "box": "ㄱ. 가변저항의 출력 전압은 보드의 ADC로 읽을 수 있다.\nㄴ. DHT11은 온도와 습도를 각각 별도의 아날로그 출력 핀으로 보낸다.\nㄷ. DHT11의 40비트 중 마지막 8비트는 오류 확인에 사용한다.\nㄹ. DHT11의 DATA와 가변저항의 가운데 단자는 모두 analogRead로 값을 얻는다.", "kind": "개념 적용", "answer": 2, "choices": ["ㄷ, ㄹ", "ㄱ, ㄷ, ㄹ", "ㄱ, ㄷ", "ㄴ, ㄹ", "ㄱ, ㄴ"], "err": ["가변저항에는 analogRead를 쓰므로 ㄱ도 참이야. ㄹ에서 DHT11까지 포함한 부분이 틀려.", "ㄹ만 제외해야 해. DHT11은 데이터 전송 규칙에 따라 여러 비트를 해석해야 값을 얻어.", "", "두 문장 모두 DHT11의 출력이 아날로그 전압이라고 가정했어. DATA로는 디지털 데이터가 전송돼.", "온도와 습도 값이 두 개여도 DATA 선은 하나야. 마지막 8비트에 대한 ㄷ도 맞아."], "hint": "센서 내부에서 이미 숫자로 변환한 데이터인지 생각해 봐.", "why": "따라서 ㄱ이 맞고 ㄴ과 ㄹ은 틀려. 40비트는 8비트씩 다섯 묶음이며 앞 네 묶음에 온습도, 마지막 묶음에 체크섬이 들어가므로 ㄷ도 맞아.", "concept": "가변저항은 연속적인 전압을 내보내서 보드의 ADC가 숫자로 바꿔. DHT11은 내부에서 변환한 측정 정보를 DATA 한 선으로 전송해.", "topic": "5차시 5~6쪽 · 신호 변환 위치"}, {"fig": "8", "stem": "그림은 4핀 푸시 버튼을 누르지 않았을 때의 내부 연결이다. 두 단자 사이에서 도통 시험을 했을 때, 누르기 전과 누르는 동안의 결과가 모두 옳은 것은?", "code": "", "box": "도통되면 1, 끊어져 있으면 0이다. 각 세 자리 숫자는 A–B, A–D, C–D의 순서이다.", "kind": "회로 해석", "answer": 4, "choices": ["111 → 101", "101 → 010", "000 → 111", "010 → 111", "101 → 111"], "err": ["누르면서 두 묶음이 연결돼. 이 보기는 누르는 순서를 반대로 해석했어.", "누를 때 새 경로가 생겨도 원래 연결된 두 쌍은 끊어지지 않아.", "스위치가 열려도 같은 쪽의 A–B와 C–D는 이미 연결돼 있어.", "누르기 전에는 A와 D 사이의 접점이 열려 있어. 같은 쪽의 두 쌍만 통해.", ""], "hint": "금속 선으로 이미 연결된 쌍부터 찾아봐.", "why": "누르기 전에는 A–B와 C–D만 통해서 101이야. 누르면 A에서 D로도 갈 수 있어 111이 돼. 버튼 입력에는 두 묶음에서 한 단자씩 골라야 해.", "concept": "4핀 버튼에서 A와 B, C와 D는 각각 내부에서 항상 이어져 있어. 버튼을 누르면 두 묶음 사이의 접점까지 이어져 네 단자가 모두 통해.", "topic": "6차시 4~5쪽 · 푸시 버튼 내부 구조"}, {"fig": "", "stem": "실습 중 필요한 기능을 사용할 순서대로 바르게 짝지은 것은?", "code": "", "box": "(가) 새 보드를 지원하는 보드 패키지를 설치한다.\n(나) 온습도 센서용 DHT 라이브러리를 설치한다.\n(다) 작성한 스케치를 컴파일하여 보드에 전송한다.", "kind": "개념 적용", "answer": 3, "choices": ["Library Manager → Boards Manager → Upload", "Select Board → Library Manager → Upload", "Boards Manager → Sketchbook → Verify", "Boards Manager → Library Manager → Upload", "Boards Manager → Library Manager → Verify"], "err": ["마지막 단계는 맞지만 앞의 두 설치 대상이 바뀌었어. DHT는 보드가 아니라 센서용 라이브러리야.", "Select Board는 사용할 보드를 선택하는 기능이야. 문제에서 요구한 첫 작업은 지원 패키지를 설치하는 거야.", "Sketchbook은 저장한 스케치를 관리해. 센서 라이브러리 설치와 실제 업로드가 모두 빠졌어.", "", "Verify는 오류를 확인할 수 있지만 새 프로그램을 보드로 전송하지 않아."], "hint": "추가할 대상이 보드인지 센서용 코드인지 구분해 봐.", "why": "보드 지원을 먼저 설치하고 센서용 라이브러리를 추가해. 마지막 작업은 실제로 보드에 보내야 하므로 Upload야.", "concept": "Boards Manager는 보드 지원 패키지, Library Manager는 기능을 추가하는 라이브러리를 관리해. Verify는 컴파일 검사, Upload는 컴파일과 보드 전송을 수행해.", "topic": "3차시 5~7쪽 · Arduino IDE"}, {"fig": "", "stem": "두 보드의 WiFi 연결이 완료된 상태에서 다음 실습 결과를 설명한 것으로 옳은 것만을 모두 고른 것은?", "code": "", "box": "A가 WiFi 네트워크를 만들고 B가 접속하였다.\nB가 PING을 보내자 A가 OK:PONG으로 응답하였다.\nㄱ. A의 동작 모드는 AP이다.\nㄴ. B는 STA이므로 데이터를 수신할 수 없다.\nㄷ. 인터넷이 연결되지 않아도 같은 네트워크에서 이 실습이 가능하다.", "kind": "개념 적용", "answer": 1, "choices": ["ㄱ만", "ㄱ, ㄷ", "ㄴ만", "ㄱ, ㄴ", "ㄱ, ㄴ, ㄷ"], "err": ["외부 서버에 접속하는 과정이 없어. 보드끼리 연결된 상태만으로도 실습할 수 있어.", "", "STA는 접속 방식이야. 한 방향으로만 데이터를 보낼 수 있다는 뜻이 아니야.", "A가 AP인 점은 맞지만 B도 A의 응답을 받을 수 있어. 인터넷이 없어도 되는 ㄷ은 포함해야 해.", "ㄴ만 빼야 해. B가 송신기라고 불려도 결과를 받는 순간에는 수신도 해."], "hint": "네트워크를 만드는 역할과 데이터를 보내는 방향을 나눠 봐.", "why": "A가 만들었으므로 ㄱ은 참이야. B가 명령을 보낸 후에는 응답을 받을 수 있으므로 ㄴ은 거짓이야. 이 실습은 두 보드 사이 통신이므로 ㄷ도 참이야.", "concept": "AP는 네트워크를 만들고 STA는 거기에 접속해. 두 역할 모두 송수신할 수 있어. 같은 로컬 네트워크의 장치끼리 통신할 때 외부 인터넷은 필수 조건이 아니야.", "topic": "7차시 4·7·10·15쪽 · 무선 통신 역할"}, {"fig": "11", "stem": "그림에서 검은색 측정선을 GND에 고정하고 빨간색 측정선을 P, Q에 차례대로 접촉하였다. 직류 전압계에 표시되는 값을 순서대로 고른 것은?", "code": "", "box": "단, 전압계에 흐르는 전류는 무시한다.", "kind": "회로 해석", "answer": 3, "choices": ["6 V, 10 V", "2 V, 4 V", "10 V, 4 V", "10 V, 6 V", "2 V, 6 V"], "err": ["두 값을 구한 순서가 바뀌었어. P에서 Q로 갈 때 200 Ω을 지나며 4 V가 떨어져.", "각각 앞의 두 저항 양단의 전압을 구했어. 두 측정 모두 기준점은 GND야.", "4 V는 P와 Q 사이의 200 Ω에 걸린 전압이야. Q와 GND 사이에는 300 Ω이 있어.", "", "2 V는 전원의 양극과 P 사이에서 떨어진 전압이야. 검은색 선이 GND에 있으므로 P는 12−2＝10 V야."], "hint": "P에서 GND까지 남은 저항과 Q에서 GND까지 남은 저항을 각각 구해 봐.", "why": "전체 저항은 100＋200＋300＝600 Ω, 전류는 12÷600＝0.02 A야. P에서 GND까지 500 Ω이므로 10 V, Q에서 GND까지 300 Ω이므로 6 V야.", "concept": "전압은 두 지점 사이의 차이야. GND를 기준으로 재면 측정 지점에서 GND까지 걸린 전압을 읽어. 직렬에서는 모든 저항에 같은 전류가 흘러.", "topic": "1차시 14쪽 · 2차시 3~6쪽 · 전압 측정"}, {"fig": "", "stem": "온도가 18℃ 미만이면 파랑, 18℃ 이상 25℃ 미만이면 초록, 25℃ 이상이면 빨강 LED만 켜야 한다. 다음 코드가 요구 사항과 다르게 작동하는 입력은?", "code": "if (t < 18) blue();\nif (t < 25) green();\nelse red();", "box": "각 함수는 해당 색만 켜고 다른 두 색은 끈다. 한 번의 실행이 끝난 직후를 기준으로 한다.", "kind": "코드 해석", "answer": 1, "choices": ["18℃", "17℃", "24℃", "25℃", "26℃"], "err": ["18은 18 미만이 아니고 25 미만이야. 초록만 켜져 요구 사항과 일치해.", "", "24는 두 번째 조건만 참이야. 초록이 켜지므로 정상 동작해.", "25는 25 미만이 아니므로 else에서 빨강을 켜. 경곗값 처리는 올바르게 돼.", "두 조건 모두 거짓이라 red가 실행돼. 25 이상은 빨강이 맞아."], "hint": "두 번째 if는 첫 번째 조건이 참이어도 검사할까?", "why": "17℃이면 blue가 먼저 실행되지만 17은 25보다도 작으므로 green이 다시 실행돼. 초록이 남아서 틀려. 두 번째 if를 else if로 바꾸면 파랑을 켠 뒤 남은 조건을 건너뛰어.", "concept": "독립된 if 두 개는 각각 실행돼. 여기서 else는 바로 앞의 두 번째 if와 짝을 이뤄. 마지막에 호출된 함수가 최종 색을 결정해.", "topic": "5차시 12쪽 · 독립된 if와 else if"}, {"fig": "13", "stem": "다음 회로에서 전체 합성 저항과 360 Ω 저항에 흐르는 전류를 순서대로 고른 것은? 전류는 소수 둘째 자리에서 반올림한다.", "code": "", "box": "", "kind": "회로 해석", "answer": 4, "choices": ["240 Ω, 50.0 mA", "120 Ω, 16.7 mA", "240 Ω, 33.3 mA", "660 Ω, 18.2 mA", "240 Ω, 16.7 mA"], "err": ["50 mA는 갈라지기 전의 전체 전류야. 병렬 부분에서는 두 가지로 나뉘어.", "120 Ω은 병렬 부분만 합친 값이야. 그 앞의 직렬 저항도 전체에 포함해야 해.", "33.3 mA는 6 V를 180 Ω으로 나눈 가지 전류야. 물어본 360 Ω은 저항이 두 배라 전류가 절반이야.", "세 저항을 전부 직렬로 더했어. 180 Ω과 360 Ω의 양 끝이 같으므로 여기는 병렬이야.", ""], "hint": "두 끝이 같은 저항을 먼저 하나로 합친 다음 전류가 갈라지는 지점을 봐.", "why": "앞쪽 120 Ω과 직렬이라 전체는 240 Ω이야. 12÷240＝0.05 A＝50 mA가 갈라지기 전에 흘러. 두 120 Ω에 6 V씩 걸리므로 360 Ω의 전류는 6÷360＝0.01666… A, 약 16.7 mA야.", "concept": "180 Ω과 360 Ω은 같은 두 지점에 연결돼 병렬이야. 각 저항의 역수를 더하면 1/180＋1/360＝3/360＝1/120이야. 다시 역수를 취하면 120 Ω이 돼.", "topic": "2차시 직렬·병렬 응용 · 혼합회로"}, {"fig": "", "stem": "다음은 DHT11 단품을 이용한 실습 기록이다. 수업 자료의 측정 조건과 배선을 모두 만족하도록 수정할 항목만을 고른 것은?", "code": "#define DHTPIN 2\nDHT dht(DHTPIN, DHT11);\n// loop에서 한 번씩 수행\nfloat h = dht.readHumidity();\nfloat t = dht.readTemperature();\ndelay(200);", "box": "ㄱ. DATA 선을 D4에 연결했다.\nㄴ. DATA와 5 V 사이에 10 kΩ 저항을 연결했다.\nㄷ. NC 핀을 연결하지 않았다.\nㄹ. 측정 반복 간격을 약 0.2초로 설정했다.\n단, DHTPIN 선언은 유지한다.", "kind": "코드 해석", "answer": 0, "choices": ["ㄱ, ㄹ", "ㄱ, ㄴ, ㄹ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄷ, ㄹ"], "err": ["", "ㄴ까지 바꾸면 단품에 필요한 풀업을 없애게 돼. 모듈과 단품의 차이를 구분해 봐.", "핀 불일치는 맞게 찾았어. DATA와 5 V 사이 저항은 올바른 풀업이고, 0.2초 간격이 문제야.", "두 항목 모두 정상 배선이야. NC는 미연결이고 DATA의 기본 전압은 풀업으로 유지해.", "시간은 바꿔야 하지만 NC는 연결할 필요가 없어. 코드에서 읽으려는 D2와 실제 연결이 다르다는 점을 봐."], "hint": "배선에서 바꿀 항목과 시간에서 바꿀 항목을 하나씩 찾아봐.", "why": "코드가 D2를 사용하므로 ㄱ의 DATA를 D2로 옮겨. 200ms는 0.2초라서 ㄹ도 수정해. 수업 예제처럼 delay(2000)을 쓰면 2초 간격이 돼. ㄴ과 ㄷ은 이미 맞아.", "concept": "DHTPIN은 데이터를 읽을 실제 핀 번호야. 단품은 DATA를 전원 쪽으로 당기는 풀업을 쓰고 NC는 비워 둬. 수업 자료의 측정 간격은 최소 1초야.", "topic": "5차시 2·6·9쪽 · 단품 배선과 측정 간격"}, {"fig": "15", "stem": "다음 두 PWM 신호에 대한 설명으로 옳은 것만을 모두 고른 것은? 단, 두 신호의 HIGH 전압과 LED 회로는 동일하다.", "code": "", "box": "ㄱ. 한 주기의 길이는 두 신호가 같다.\nㄴ. (나)의 듀티비는 (가)의 3배이다.\nㄷ. (나)는 HIGH일 때의 전압이 (가)의 3배이다.\nㄹ. 같은 시간 동안 LED가 켜져 있는 비율은 (나)가 더 크다.", "kind": "회로 해석", "answer": 2, "choices": ["ㄴ, ㄹ", "ㄱ, ㄴ, ㄷ, ㄹ", "ㄱ, ㄴ, ㄹ", "ㄱ, ㄹ", "ㄱ, ㄷ"], "err": ["두 파형 모두 상승하는 시점이 0, 4, 8 ms로 같아. 주기도 같으므로 ㄱ을 포함해야 해.", "ㄷ을 제외해야 해. 펄스가 가로로 길어져도 세로 높이인 HIGH 전압은 같아.", "", "75%를 25%로 나누면 3이므로 ㄴ도 참이야. 두 비율의 차이는 50%포인트야.", "3배 차이 나는 것은 전압 높이가 아니라 한 주기에서 HIGH인 시간이야."], "hint": "한 주기에 포함된 전체 눈금과 HIGH 눈금의 개수를 따로 세어 봐.", "why": "두 파형 모두 4 ms마다 반복돼. (가)는 1÷4＝25%, (나)는 3÷4＝75%이므로 ㄱ, ㄴ, ㄹ이 맞아. HIGH 전압의 높이는 같아서 ㄷ은 틀려.", "concept": "듀티비는 HIGH인 시간÷한 주기×100이야. 같은 높이의 펄스도 가로 폭을 바꾸면 켜져 있는 시간의 비율이 달라져.", "topic": "4차시 11~12쪽 · PWM 파형"}, {"fig": "", "stem": "다음 전원 어댑터의 출력 단자에 10 Ω 저항 하나를 연결하였다. 출력 전압이 정격값으로 유지될 때 저항에 흐르는 전류와 소비 전력은?", "code": "", "box": "입력   AC 100–240 V, 50/60 Hz, 0.3 A\n출력   DC 5.0 V, 1.55 A", "kind": "개념 적용", "answer": 3, "choices": ["2 A, 10 W", "0.5 A, 5 W", "1.55 A, 7.75 W", "0.5 A, 2.5 W", "0.3 A, 1.5 W"], "err": ["10÷5로 계산하면 저항과 전압의 순서가 바뀌어. 전류는 전압을 저항으로 나눠.", "전류는 맞아. 5 V는 전압이고 소비 전력은 여기에 0.5 A를 곱해야 해.", "어댑터의 정격 출력 전력과 부하의 실제 소비 전력을 구분해야 해. 여기서는 10 Ω이 연결돼 있어.", "", "0.3 A는 어댑터 입력 쪽 표기야. 출력 저항의 전류는 5 V와 10 Ω으로 구해."], "hint": "저항이 연결된 쪽이 입력인지 출력인지 먼저 확인해 봐.", "why": "저항에는 출력 전압 5 V가 걸려. I＝5÷10＝0.5 A이고 P＝5×0.5＝2.5 W야. 1.55 A를 항상 흘려보낸다고 생각하면 안 돼.", "concept": "어댑터의 정격 출력 전류는 공급하도록 설계된 전류의 한도야. 실제 전류는 출력 전압과 연결한 저항에 의해 결정돼. 소비 전력은 전압×전류야.", "topic": "1차시 10~11쪽 · 정격 표시와 소비 전력"}, {"fig": "17", "stem": "그림에서 주변이 밝아져 CdS의 저항이 30 kΩ에서 10 kΩ으로 감소하였다. A0 전압의 변화와 LED 상태 변화로 옳은 것은?", "code": "int x = analogRead(A0);\ndigitalWrite(11, x >= 500 ? HIGH : LOW);", "box": "ADC는 0–5 V를 0–1023으로 변환한다. D11이 HIGH일 때 LED가 켜진다.", "kind": "회로 해석", "answer": 0, "choices": ["1.25 V → 2.5 V, 꺼짐 → 켜짐", "3.75 V → 2.5 V, 켜짐 → 켜짐", "1.25 V → 2.5 V, 꺼짐 → 꺼짐", "1.25 V → 2.5 V, 켜짐 → 꺼짐", "2.5 V → 1.25 V, 켜짐 → 꺼짐"], "err": ["", "3.75 V는 처음에 CdS 양단에 걸린 전압이야. A0는 GND를 기준으로 아래쪽 고정 저항의 전압을 읽어.", "마지막 2.5 V를 500과 바로 비교하면 안 돼. 변환된 ADC 값은 약 512야.", "전압 계산은 맞아. x가 500 이상일 때 HIGH가 되므로 처음에는 꺼지고 나중에 켜져.", "처음에는 CdS가 30 kΩ이라서 고정 저항은 전체의 1/4이야. 두 저항이 같은 건 나중이야."], "hint": "A0는 아래쪽에 해당하는 GND 쪽 10 kΩ에 걸린 전압을 읽어.", "why": "처음에는 5×10÷40＝1.25 V라서 ADC 값은 약 256이고 꺼져. 밝아지면 5×10÷20＝2.5 V라서 ADC 값은 약 512가 되어 켜져.", "concept": "직렬회로에서 각 저항에 걸리는 전압은 그 저항의 크기에 비례해. 따라서 A0 전압은 5 V에 GND 쪽 저항을 전체 저항으로 나눈 비율을 곱해 구해.", "topic": "4차시 8·17쪽 응용 · 조도 센서와 분압"}, {"fig": "", "stem": "다음 코드는 입력에 따라 LED를 점멸시킨다. 주어진 측정값을 한 번씩 순서대로 처리할 때 LED를 켜는 명령의 실행 횟수와 HIGH 유지 시간의 합은?", "code": "if (temp >= 26 || humi >= 70) {\n  digitalWrite(10, HIGH); delay(100);\n  digitalWrite(10, LOW);  delay(100);\n} else digitalWrite(10, LOW);", "box": "(온도 ℃, 습도 %) 순서로 입력한다.\n(26, 60) → (25, 70) → (27, 72) → (25, 69)\n단, delay 외의 실행 시간은 무시한다.", "kind": "코드 해석", "answer": 2, "choices": ["1회, 100 ms", "4회, 400 ms", "3회, 300 ms", "3회, 600 ms", "2회, 200 ms"], "err": ["두 조건이 동시에 참일 때만 센 결과야. 논리합에서는 하나만 만족해도 실행돼.", "세 번째 입력에서 두 조건을 만족해도 HIGH 명령은 한 번만 실행돼. 네 번째는 둘 다 거짓이야.", "", "점멸 한 번에 걸리는 전체 시간은 200ms이지만 그중 절반은 꺼져 있어.", "세 번째처럼 두 조건이 모두 참이어도 논리합은 참이야. 첫 두 입력의 경곗값도 포함해."], "hint": "두 조건을 모두 만족하면 if 안으로 몇 번 들어갈까?", "why": "첫 번째는 온도, 두 번째는 습도, 세 번째는 둘 다 만족해. 마지막은 둘 다 미달이야. 총 3회 켜지고 한 번에 100ms씩이므로 합계는 300ms야.", "concept": "논리합은 둘 중 하나라도 참이면 전체가 참이야. 조건을 두 개 만족해도 한 번 검사할 때 if 블록은 한 번만 실행돼. LOW 시간은 HIGH 시간에 포함하지 않아.", "topic": "5차시 11쪽 · 논리합과 점멸"}, {"fig": "", "stem": "다음 두 실험에서 버튼을 떼었을 때 입력이 달라지는 이유와 두 번째 실험에서 버튼을 눌렀을 때 10 kΩ에 흐르는 전류를 바르게 짝지은 것은?", "code": "", "box": "실험 1  D2를 INPUT으로 설정하고 D2와 5 V 사이에 버튼만 연결했다. 떼면 값이 불규칙하다.\n실험 2  같은 회로에서 D2와 GND 사이에 10 kΩ을 추가했다. 떼면 LOW로 유지된다.\n단, 핀으로 들어가는 전류는 무시한다.", "kind": "개념 적용", "answer": 1, "choices": ["풀다운으로 플로팅 방지, 0 mA", "풀다운으로 플로팅 방지, 0.5 mA", "풀업으로 플로팅 방지, 500 mA", "풀업으로 플로팅 방지, 0.5 mA", "풀다운으로 플로팅 방지, 0.0005 mA"], "err": ["입력 핀으로 들어가는 전류는 무시해도 버튼과 저항을 따라 5 V에서 GND로 흐르는 전류는 있어.", "", "GND와 연결된 저항은 풀다운이야. 10 kΩ은 10 Ω의 1,000배여서 전류도 1,000분의 1이 돼.", "수치는 맞지만 저항은 GND로 이어져 있어. 전원 쪽으로 연결해야 풀업이야.", "0.0005까지는 A 단위야. mA로 표시하려면 1,000배 해야 해."], "hint": "버튼을 뗀 상태와 눌렀을 때 저항 양 끝의 전압을 따로 봐.", "why": "버튼을 누르면 저항 위쪽은 5 V, 아래쪽은 GND야. 10 kΩ＝10,000 Ω이므로 5÷10,000＝0.0005 A야. A에서 mA로 바꾸려면 1,000을 곱해서 0.5 mA가 돼.", "concept": "실험 1에서는 버튼을 떼면 입력 전압을 결정할 연결이 사라져 플로팅이 생겨. 실험 2에서는 저항을 통해 GND로 연결돼서 평소 LOW가 돼. 이런 저항이 풀다운이야.", "topic": "6차시 6~8쪽 · 플로팅과 풀다운 전류"}, {"fig": "", "stem": "다음 실습에서 (가), (나), (다)의 연결을 순서대로 바르게 짝지은 것은?", "code": "// B에서 읽은 v를 PWM 명령으로 전송\nint v = map(analogRead((가)), 0, 1023, 0, 255);\n// A에서 수신한 밝기 n을 출력\nanalogWrite((나), n);", "box": "B에서 버튼을 누르면 TOGGLE을 전송한다.\nA에서는 TOGGLE을 받을 때 (다)의 상태만 반전한다.\n수업에서 사용한 보드와 핀 배치를 따른다.", "kind": "코드 해석", "answer": 4, "choices": ["A0, D13, D9", "A0, D11, D13", "D2, D13, D9", "D2, D9, D13", "A0, D9, D13"], "err": ["외부 LED의 밝기와 내장 LED의 켜짐 상태를 담당하는 핀이 서로 바뀌었어.", "D11도 PWM 기능은 있지만 이 수업 회로에서 외부 LED가 연결된 핀은 D9야. 기능과 실제 배선을 함께 봐야 해.", "버튼 입력을 밝기 입력으로 골랐고 두 출력 핀의 역할도 바뀌었어. ADC 입력부터 찾아봐.", "D2는 버튼용 디지털 입력이야. 연속적인 밝기 값을 구할 가변저항은 A0에 있어.", ""], "hint": "값을 측정하는 보드와 LED를 실제로 켜는 보드를 구분해 봐.", "why": "analogRead 자리에는 A0가 들어가. 밝기 명령은 외부 LED가 연결된 D9로 출력해. 버튼의 TOGGLE은 내장 LED D13만 반전시켜.", "concept": "B의 A0는 가변저항의 아날로그 값을 읽고 D2는 버튼의 디지털 상태를 읽어. A는 D9에서 PWM을 출력하고 D13으로 내장 LED를 제어해.", "topic": "7차시 3~4·15쪽 · 입력과 출력 연결"}],art={"1": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0ODAiIGhlaWdodD0iMTUyIiB2aWV3Qm94PSIwIDAgNDgwIDE1MiI+PGcgc3Ryb2tlPSIjMjU0NDViIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSI+PHBhdGggZD0iTTE5NCA0NEgxMzBWMTE2SDE5NCBNMjY2IDQ0SDM2MFYxMTZIMjY2IE0xMzAgODBINjAgTTM2MCA4MEg0MTgiLz48Y2lyY2xlIGN4PSIxMzAiIGN5PSI4MCIgcj0iMyIgZmlsbD0iIzI1NDQ1YiIvPjxjaXJjbGUgY3g9IjM2MCIgY3k9IjgwIiByPSIzIiBmaWxsPSIjMjU0NDViIi8+PHRleHQgeD0iMzUiIHk9Ijg2IiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+MTIgVjwvdGV4dD48dGV4dCB4PSI0NDAiIHk9Ijg2IiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+R05EPC90ZXh0PjxwYXRoIGQ9Ik0xOTQgNDRoOWw1IC04IDkgMTYgOSAtMTYgOSAxNiA5IC0xNiA5IDE2IDQgLThoOSIvPjx0ZXh0IHg9IjIzMCIgeT0iMjgiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj5S4oKBICAzMDAgzqk8L3RleHQ+PHBhdGggZD0iTTE5NCAxMTZoOWw1IC04IDkgMTYgOSAtMTYgOSAxNiA5IC0xNiA5IDE2IDQgLThoOSIvPjx0ZXh0IHg9IjIzMCIgeT0iMTAwIiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+UuKCgiAgPzwvdGV4dD48L2c+PC9zdmc+", "11": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0ODAiIGhlaWdodD0iMTE2IiB2aWV3Qm94PSIwIDAgNDgwIDExNiI+PGcgc3Ryb2tlPSIjMjU0NDViIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSI+PHBhdGggZD0iTTU2IDcwSDg1IE0xNTcgNzBIMjA1IE0yNzcgNzBIMzI1IE0zOTcgNzBINDI0Ii8+PHBhdGggZD0iTTg1IDcwaDlsNSAtOCA5IDE2IDkgLTE2IDkgMTYgOSAtMTYgOSAxNiA0IC04aDkiLz48dGV4dCB4PSIxMjEiIHk9IjU0IiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+MTAwIM6pPC90ZXh0PjxwYXRoIGQ9Ik0yMDUgNzBoOWw1IC04IDkgMTYgOSAtMTYgOSAxNiA5IC0xNiA5IDE2IDQgLThoOSIvPjx0ZXh0IHg9IjI0MSIgeT0iNTQiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj4yMDAgzqk8L3RleHQ+PHBhdGggZD0iTTMyNSA3MGg5bDUgLTggOSAxNiA5IC0xNiA5IDE2IDkgLTE2IDkgMTYgNCAtOGg5Ii8+PHRleHQgeD0iMzYxIiB5PSI1NCIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPjMwMCDOqTwvdGV4dD48dGV4dCB4PSIzMiIgeT0iNzUiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj4xMiBWPC90ZXh0Pjx0ZXh0IHg9IjQ0NyIgeT0iNzUiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj5HTkQ8L3RleHQ+PGNpcmNsZSBjeD0iMTgxIiBjeT0iNzAiIHI9IjMiIGZpbGw9IiMyNTQ0NWIiLz48dGV4dCB4PSIxODEiIHk9Ijk3IiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+UDwvdGV4dD48Y2lyY2xlIGN4PSIzMDEiIGN5PSI3MCIgcj0iMyIgZmlsbD0iIzI1NDQ1YiIvPjx0ZXh0IHg9IjMwMSIgeT0iOTciIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj5RPC90ZXh0PjwvZz48L3N2Zz4=", "13": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0ODAiIGhlaWdodD0iMTUyIiB2aWV3Qm94PSIwIDAgNDgwIDE1MiI+PGcgc3Ryb2tlPSIjMjU0NDViIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSI+PHBhdGggZD0iTTU4IDg1SDg0IE0xNTYgODVIMjA4VjQ0SDI1OSBNMjA4IDg1VjEyM0gyNTkgTTMzMSA0NEgzOTBWMTIzSDMzMSBNMzkwIDg1SDQxNiIvPjxjaXJjbGUgY3g9IjIwOCIgY3k9Ijg1IiByPSIzIiBmaWxsPSIjMjU0NDViIi8+PGNpcmNsZSBjeD0iMzkwIiBjeT0iODUiIHI9IjMiIGZpbGw9IiMyNTQ0NWIiLz48cGF0aCBkPSJNODQgODVoOWw1IC04IDkgMTYgOSAtMTYgOSAxNiA5IC0xNiA5IDE2IDQgLThoOSIvPjx0ZXh0IHg9IjEyMCIgeT0iNjkiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj4xMjAgzqk8L3RleHQ+PHBhdGggZD0iTTI1OSA0NGg5bDUgLTggOSAxNiA5IC0xNiA5IDE2IDkgLTE2IDkgMTYgNCAtOGg5Ii8+PHRleHQgeD0iMjk1IiB5PSIyOCIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPjE4MCDOqTwvdGV4dD48cGF0aCBkPSJNMjU5IDEyM2g5bDUgLTggOSAxNiA5IC0xNiA5IDE2IDkgLTE2IDkgMTYgNCAtOGg5Ii8+PHRleHQgeD0iMjk1IiB5PSIxMDciIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj4zNjAgzqk8L3RleHQ+PHRleHQgeD0iMzMiIHk9IjkxIiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+MTIgVjwvdGV4dD48dGV4dCB4PSI0NDAiIHk9IjkxIiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+R05EPC90ZXh0PjwvZz48L3N2Zz4=", "4": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0ODAiIGhlaWdodD0iMTM4IiB2aWV3Qm94PSIwIDAgNDgwIDEzOCI+PGcgc3Ryb2tlPSIjMjU0NDViIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSI+PHBhdGggZD0iTTcyIDY3SDE0MiBNMTQyIDY3TDE5MyA0MyBNMTk1IDY3SDMwNCBNMzc2IDY3SDQxOCBNMjQ3IDY3VjEwNyIvPjxjaXJjbGUgY3g9IjE0MiIgY3k9IjY3IiByPSIzIiBmaWxsPSIjMjU0NDViIi8+PGNpcmNsZSBjeD0iMTk1IiBjeT0iNjciIHI9IjMiIGZpbGw9IiMyNTQ0NWIiLz48Y2lyY2xlIGN4PSIyNDciIGN5PSI2NyIgcj0iMyIgZmlsbD0iIzI1NDQ1YiIvPjx0ZXh0IHg9IjQ3IiB5PSI3MyIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPjUgVjwvdGV4dD48dGV4dCB4PSI0NDMiIHk9IjczIiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+R05EPC90ZXh0PjxwYXRoIGQ9Ik0zMDQgNjdoOWw1IC04IDkgMTYgOSAtMTYgOSAxNiA5IC0xNiA5IDE2IDQgLThoOSIvPjx0ZXh0IHg9IjM0MCIgeT0iNTEiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj4xMCBrzqk8L3RleHQ+PHRleHQgeD0iMjQ3IiB5PSIxMjUiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj5EMjwvdGV4dD48dGV4dCB4PSIxNjMiIHk9IjI5IiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+U1c8L3RleHQ+PC9nPjwvc3ZnPg==", "6": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0ODAiIGhlaWdodD0iMTUyIiB2aWV3Qm94PSIwIDAgNDgwIDE1MiI+PGcgc3Ryb2tlPSIjMjU0NDViIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSI+PHBhdGggZD0iTTY1IDcwSDIwNCBNMjc2IDcwSDQxMCBNMjQwIDExOVY4M2wtNSA4bTUgLTggNSA4Ii8+PHBhdGggZD0iTTIwNCA3MGg5bDUgLTggOSAxNiA5IC0xNiA5IDE2IDkgLTE2IDkgMTYgNCAtOGg5Ii8+PHRleHQgeD0iMjQwIiB5PSI1NCIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPjEwIGvOqTwvdGV4dD48dGV4dCB4PSI0MyIgeT0iNzYiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj41IFY8L3RleHQ+PHRleHQgeD0iNDM3IiB5PSI3NiIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPkdORDwvdGV4dD48dGV4dCB4PSIyNDAiIHk9IjE0MSIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPkEwPC90ZXh0PjwvZz48L3N2Zz4=", "8": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0ODAiIGhlaWdodD0iMTUyIiB2aWV3Qm94PSIwIDAgNDgwIDE1MiI+PGcgc3Ryb2tlPSIjMjU0NDViIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSI+PHBhdGggZD0iTTIwOCA1MFYxMTcgTTI5MSA1MFYxMTcgTTIwOCA4M0gyMzRMMjcwIDYyIE0yNzEgODNIMjkxIi8+PGNpcmNsZSBjeD0iMjA4IiBjeT0iNTAiIHI9IjMiIGZpbGw9IiMyNTQ0NWIiLz48dGV4dCB4PSIyMjgiIHk9IjU1IiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+QTwvdGV4dD48Y2lyY2xlIGN4PSIyMDgiIGN5PSIxMTciIHI9IjMiIGZpbGw9IiMyNTQ0NWIiLz48dGV4dCB4PSIyMjgiIHk9IjEyMiIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPkI8L3RleHQ+PGNpcmNsZSBjeD0iMjkxIiBjeT0iNTAiIHI9IjMiIGZpbGw9IiMyNTQ0NWIiLz48dGV4dCB4PSIyNzEiIHk9IjU1IiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+QzwvdGV4dD48Y2lyY2xlIGN4PSIyOTEiIGN5PSIxMTciIHI9IjMiIGZpbGw9IiMyNTQ0NWIiLz48dGV4dCB4PSIyNzEiIHk9IjEyMiIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPkQ8L3RleHQ+PGNpcmNsZSBjeD0iMjM0IiBjeT0iODMiIHI9IjMiIGZpbGw9IiMyNTQ0NWIiLz48Y2lyY2xlIGN4PSIyNzEiIGN5PSI4MyIgcj0iMyIgZmlsbD0iIzI1NDQ1YiIvPjwvZz48L3N2Zz4=", "17": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0ODAiIGhlaWdodD0iMTQwIiB2aWV3Qm94PSIwIDAgNDgwIDE0MCI+PGcgc3Ryb2tlPSIjMjU0NDViIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSI+PHBhdGggZD0iTTc0IDY0SDEyMiBNMTk0IDY0SDI5MyBNMzY1IDY0SDQxMiBNMjQ1IDY0VjEwNCIvPjx0ZXh0IHg9IjQ2IiB5PSI3MCIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPjUgVjwvdGV4dD48cGF0aCBkPSJNMTIyIDY0aDlsNSAtOCA5IDE2IDkgLTE2IDkgMTYgOSAtMTYgOSAxNiA0IC04aDkiLz48dGV4dCB4PSIxNTgiIHk9IjQ4IiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+Q2RTPC90ZXh0PjxwYXRoIGQ9Ik0yOTMgNjRoOWw1IC04IDkgMTYgOSAtMTYgOSAxNiA5IC0xNiA5IDE2IDQgLThoOSIvPjx0ZXh0IHg9IjMyOSIgeT0iNDgiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj4xMCBrzqk8L3RleHQ+PHRleHQgeD0iNDM4IiB5PSI3MCIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPkdORDwvdGV4dD48Y2lyY2xlIGN4PSIyNDUiIGN5PSI2NCIgcj0iMyIgZmlsbD0iIzI1NDQ1YiIvPjx0ZXh0IHg9IjI0NSIgeT0iMTI0IiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+QTA8L3RleHQ+PC9nPjwvc3ZnPg==", "3": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0ODAiIGhlaWdodD0iMTUyIiB2aWV3Qm94PSIwIDAgNDgwIDE1MiI+PGcgc3Ryb2tlPSIjMjU0NDViIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSI+PHBhdGggZD0iTTU1IDQ1SDE0MFYxMTAgTTE0MCA0NUgyMjAgTTI5MiA0NUgzNjdWMTEwSDI3OCBNMjM0IDExMEgxNDAgTTM2NyA3OUg0MDMiLz48cGF0aCBkPSJNMjIwIDQ1aDlsNSAtOCA5IDE2IDkgLTE2IDkgMTYgOSAtMTYgOSAxNiA0IC04aDkiLz48dGV4dCB4PSIyNTYiIHk9IjI5IiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+UjwvdGV4dD48Y2lyY2xlIGN4PSIyNTYiIGN5PSIxMTAiIHI9IjIyIi8+PHRleHQgeD0iMjU2IiB5PSIxMTYiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj4/PC90ZXh0PjxjaXJjbGUgY3g9IjE0MCIgY3k9IjQ1IiByPSIzIiBmaWxsPSIjMjU0NDViIi8+PGNpcmNsZSBjeD0iMzY3IiBjeT0iNzkiIHI9IjMiIGZpbGw9IiMyNTQ0NWIiLz48dGV4dCB4PSIzMiIgeT0iNTEiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj4rIFY8L3RleHQ+PHRleHQgeD0iNDMwIiB5PSI4NSIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPkdORDwvdGV4dD48L2c+PC9zdmc+", "15": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0ODAiIGhlaWdodD0iMTYwIiB2aWV3Qm94PSIwIDAgNDgwIDE2MCI+PGcgc3Ryb2tlPSIjMjU0NDViIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSI+PHBhdGggb3BhY2l0eT0iLjE2IiBkPSJNODUgMTBWMTI4Ii8+PHRleHQgeD0iODUiIHk9IjE1MCIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPjA8L3RleHQ+PHBhdGggb3BhY2l0eT0iLjE2IiBkPSJNMTI3IDEwVjEyOCIvPjx0ZXh0IHg9IjEyNyIgeT0iMTUwIiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+MTwvdGV4dD48cGF0aCBvcGFjaXR5PSIuMTYiIGQ9Ik0xNjkgMTBWMTI4Ii8+PHRleHQgeD0iMTY5IiB5PSIxNTAiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj4yPC90ZXh0PjxwYXRoIG9wYWNpdHk9Ii4xNiIgZD0iTTIxMSAxMFYxMjgiLz48dGV4dCB4PSIyMTEiIHk9IjE1MCIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPjM8L3RleHQ+PHBhdGggb3BhY2l0eT0iLjE2IiBkPSJNMjUzIDEwVjEyOCIvPjx0ZXh0IHg9IjI1MyIgeT0iMTUwIiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+NDwvdGV4dD48cGF0aCBvcGFjaXR5PSIuMTYiIGQ9Ik0yOTUgMTBWMTI4Ii8+PHRleHQgeD0iMjk1IiB5PSIxNTAiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj41PC90ZXh0PjxwYXRoIG9wYWNpdHk9Ii4xNiIgZD0iTTMzNyAxMFYxMjgiLz48dGV4dCB4PSIzMzciIHk9IjE1MCIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPjY8L3RleHQ+PHBhdGggb3BhY2l0eT0iLjE2IiBkPSJNMzc5IDEwVjEyOCIvPjx0ZXh0IHg9IjM3OSIgeT0iMTUwIiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+NzwvdGV4dD48cGF0aCBvcGFjaXR5PSIuMTYiIGQ9Ik00MjEgMTBWMTI4Ii8+PHRleHQgeD0iNDIxIiB5PSIxNTAiIHN0cm9rZT0ibm9uZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LXNpemU9IjE3IiBmaWxsPSIjMTYzOTUzIj44PC90ZXh0Pjx0ZXh0IHg9IjM5IiB5PSI0MSIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPijqsIApPC90ZXh0PjxwYXRoIGQ9Ik04NSA1MXYtMzNoNDJ2MzNoMTI2di0zM2g0MnYzM2gxMjZ2LTMzIi8+PHRleHQgeD0iMzkiIHk9IjEwNyIgc3Ryb2tlPSJub25lIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiMxNjM5NTMiPijrgpgpPC90ZXh0PjxwYXRoIGQ9Ik04NSAxMTd2LTMzaDEyNnYzM2g0MnYtMzNoMTI2djMzaDQydi0zMyIvPjx0ZXh0IHg9IjQ1MyIgeT0iMTQ5IiBzdHJva2U9Im5vbmUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1zaXplPSIxNyIgZmlsbD0iIzE2Mzk1MyI+bXM8L3RleHQ+PC9nPjwvc3ZnPg=="};
+const KEY='iot.iot-all-new.20.v1',N=20, $=s=>document.getElementById(s),main=$('screen'),modal=$('modal');
+const ico={hint:'M9 18h6m-5 3h4M8 15a7 7 0 1 1 8 0v1H8z',tick:'M4 12l5 5L10 6',cross:'M6 6l12 12M18 6 6 18',zoom:'M17 10a7 7 0 1 0-14 0 7 7 0 1 0 14 0M15 15l6 6M7 10h6M10 7v6',save:'M5 3h11l5 5v12H3V3h2M8 3v6h8V3M8 10v-7h8v7',hintOpen:'M3 5h7l2 2 2-2h7v14h-7l-2 1-2-1H3zM12 7v13',list:'M3 5h1m4 0h13M3 12h1m4 0h13M3 19h1m4 0h13',disk:'M12 3v11m-5-5 5 5 5-5M4 14v6h16v-6'};
+const icon=k=>'<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="'+ico[k]+'"/></svg>';
+const btn=(a,t,c='',extra='')=>'<button type="button" data-do="'+a+'" class="'+c+'" '+extra+'>'+t+'</button>';
+const safe=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const empty=()=>({v:1,p:Array(N).fill(0),i:0,done:false,rev:[],pending:[],at:0,stamp:0});
+const valid=s=>!!s&&s.v===1&&Array.isArray(s.p)&&s.p.length===N&&s.p.every(a=>Number.isInteger(a)&&a>=0&&a<=6)&&Number.isInteger(s.i)&&s.i>=0&&s.i<N&&Array.isArray(s.pending)&&Array.isArray(s.rev)&&s.pending.every(i=>s.rev.includes(i))&&s.rev.length<=10&&s.rev.every(id=>Number.isInteger(id)&&id>=0&&id<N&&Math.floor(id/10)===Math.floor(s.i/10))&&new Set(s.rev).size===s.rev.length&&Number.isInteger(s.at)&&s.at>=0&&s.at<Math.max(1,s.rev.length)&&typeof s.done==='boolean'&&Number.isSafeInteger(s.stamp)&&s.stamp>=0;
+function readJSON(raw){try{const x=JSON.parse(raw);return valid(x)?x:null}catch{return null}}
+let s=empty(),hint=false,db=null,okLocal=false,okDB=false,busy=true,loaded=false,version=0;
+function readLocal(){try{return readJSON(localStorage.getItem(KEY))}catch{return null}}
+function localWrite(raw){try{localStorage.setItem(KEY,raw);return localStorage.getItem(KEY)===raw}catch{return false}}
+function openDB(){
+ return new Promise(resolve=>{
+  let t=setTimeout(()=>resolve(null),1600);
+  const end=o=>{clearTimeout(t);resolve(o)};
+  try{const req=indexedDB.open('iot-iot-all-new-study-v1',1);
+  req.onupgradeneeded=()=>req.result.createObjectStore('state');
+  req.onblocked=req.onerror=()=>end(null);
+  req.onsuccess=()=>{db=req.result;db.onversionchange=()=>{db.close();db=null;okDB=false};
+   try{const r=db.transaction('state').objectStore('state').get(KEY);r.onsuccess=()=>end(readJSON(r.result));r.onerror=()=>end(null)}catch{end(null)}
+  }}catch{end(null)}
+ })
+}
+function dbWrite(raw){
+ if(!db)return Promise.resolve(false);
+ return new Promise(resolve=>{try{
+ const deadline=setTimeout(()=>resolve(false),2500);
+ const t=db.transaction('state','readwrite'),store=t.objectStore('state');
+ let same=false;store.put(raw,KEY);const verify=store.get(KEY);
+ verify.onsuccess=()=>same=verify.result===raw;
+ t.oncomplete=()=>{clearTimeout(deadline);resolve(same)};t.onabort=t.onerror=()=>{clearTimeout(deadline);resolve(false)}
+ }catch{resolve(false)}})
+}
+function fragilePreview(){
+ try{return window.self!==window.top||['blob:','data:','about:'].includes(window.location?.protocol)}catch{return true}
+}
+function storageUI(){
+ const limited=fragilePreview(),saved=okLocal||okDB;
+ const label=busy?'저장 중':!saved?'진도 보관':limited?'임시 저장':'저장됨';
+ $('save').innerHTML=icon(busy?'save':saved&&!limited?'tick':'disk')+label;
+ $('save').style.color=busy?'#546786':saved&&!limited?'#09664c':'#934414';
+ const alert=$('notice');alert.hidden=busy||saved&&(!limited||!total());
+ alert.innerHTML=alert.hidden?'':(saved?'미리보기를 닫으면 기록이 사라질 수 있어.':'여기서는 자동 저장이 안 돼.')+' '+btn('download','이어풀기 파일 받기')+btn('storage','코드 보기');
+
+}
+async function persist(touch=true){
+ if(touch)s.stamp=Math.max(Date.now(),s.stamp+1);
+ const raw=JSON.stringify(s),ticket=++version;
+ okDB=false;okLocal=localWrite(raw);busy=!okLocal&&!!db;storageUI();
+ const confirmed=await dbWrite(raw);if(ticket!==version)return;
+ okDB=confirmed;busy=false;storageUI()
+}
+const group=()=>Math.floor(s.i/10),ten=g=>Array.from({length:10},(_,j)=>g*10+j),review=()=>!!s.rev.length;
+const queue=()=>review()?s.rev:ten(group()),id=()=>review()?s.rev[s.at]:s.i,pos=()=>review()?s.at:s.i%10;
+const miss=i=>s.p[i]!==0&&s.p[i]!==bank[i].answer+1;
+const waiting=j=>review()&&s.pending.includes(j);
+const total=()=>s.p.filter(x=>x>0).length;
+function first(g){let l=ten(g);return l.find(x=>s.p[x]===0)??l[0]}
+function change(){hint=false;render();persist();window.scrollTo(0,0)}
+function updateProgress(){
+ $('total').textContent='5지선다 · '+total()+' / 20문제';
+ $('sets').innerHTML=icon('list')+'회차 선택';
+}
+function tip(){return '<div class="tiprow">'+btn('tip',icon('hint')+(hint?'힌트 접기':'힌트 보기'),'link','aria-expanded="'+hint+'"')+btn('reveal','정답 보기','muted')+'</div>'+(hint?'<div class="tip">'+safe(bank[id()].hint)+'</div>':'')}
+function showCode(code){
+ return '<pre>'+safe(code).replace(/(\b(?:void|int|if|else|float|HIGH|LOW|OUTPUT|INPUT_PULLUP)\b|_{3,})/g,w=>w[0]==='_'?'<em>'+w+'</em>':'<b>'+w+'</b>')+'</pre>'
+}
+function nextUnsolved(i){
+ for(let k=1;k<=N;k++){let j=(i+k)%N;if(!s.p[j])return j}
+ return -1
+}
+function render(){
+ updateProgress();
+ if(s.done){end();return}
+ const i=id(),q=bank[i],p=waiting(i)?0:s.p[i],answered=p!==0,yes=p===q.answer+1,last=pos()===queue().length-1;
+ const prog=queue().map((j,k)=>'<i class="'+(k===pos()?'current':s.p[j]?(miss(j)?'miss':'past'):'')+'"></i>').join('');
+ const label=review()?'오답 복습':(group()+1)+'회 예상 문제';
+ let html='<article><div class="row meta">'+btn('sets',label+' · '+q.kind+' · 10점')+'<span><b>'+(pos()+1)+'</b> / '+queue().length+'</span></div><div class="rail" aria-hidden="true">'+prog+'</div>';
+ html+='<h1>'+safe(q.stem)+'</h1>';
+ if(q.fig)html+=btn('zoom','<img alt="문제의 회로도" src="'+art[q.fig]+'"><span>'+icon('zoom')+'</span>','art','aria-label="회로도 확대"');
+ if(q.code)html+=showCode(q.code);
+ if(q.box)html+='<div class="box">'+(q.box.includes('ㄱ.')?'<b>〈보기〉</b>':'')+safe(q.box)+'</div>';
+ html+='<div class="opts">'+q.choices.map((op,k)=>{
+ const stat=answered?(k===q.answer?'win':k===p-1?'no':'else'):'';
+ return btn('a'+k,'<span class="letter">'+'①②③④⑤'[k]+'</span><span>'+safe(op)+'</span>'+(stat==='win'?icon('tick'):stat==='no'?icon('cross'):''),'opt '+stat,answered?'disabled':'')
+ }).join('')+'</div>';
+ if(answered){
+ const nums='①②③④⑤';
+ const msg=(yes?'정답  ':p===6?'정답 보기  ':'정답  ')+nums[q.answer]+' '+safe(q.choices[q.answer]);
+ const wrong=!yes&&p!==6;
+ const note=wrong?'<h3>내가 고른 '+nums[p-1]+' '+safe(q.choices[p-1])+'</h3><p class="my">'+safe(q.err[p-1])+'</p>':'';
+ const others=q.err.map((r,k)=>r&&k!==p-1?'<p>'+nums[k]+' '+safe(q.choices[k])+'<br>'+safe(r)+'</p>':'').join('');
+ const details='<h3>핵심 개념 · '+safe(q.topic)+'</h3><p>'+safe(q.concept)+'</p>';
+ html+='<div id="explain" class="explain '+(yes?'right':wrong?'wrong':'')+'" role="status"><strong>'+msg+'</strong>'+note+(yes?'':details)+'<h3>풀이</h3><p>'+safe(q.why)+'</p><details><summary>'+(yes?'핵심 개념과 오답 해설':'다른 보기 해설')+'</summary>'+(yes?details:'')+others+'</details></div>';
+ }else html+=tip();
+ html+='<footer>'+btn('prev','이전','prev',pos()===0?'disabled':'')+
+ (answered?btn('next',last?'결과 보기':'다음 문제','primary'):btn('skip','나중에 풀기','muted small'))+'</footer></article>';
+ main.innerHTML=html
+}
+function end(){
+ const g=group(),ids=queue(),correct=ids.filter(j=>s.p[j]&&!miss(j)).length,unresolved=ids.filter(j=>!s.p[j]||waiting(j)).length,errors=ids.filter(j=>miss(j)&&!waiting(j)).length;
+ const todo=nextUnsolved(s.i),allDone=total()===N;
+ let head=unresolved?'남은 문제도 풀어 볼까?':review()?'복습 완료':allDone?'20문제를 다 풀었어!':(g+1)+'회 완료';
+ let desc=[errors?'다시 볼 문제 '+errors+'개':'',unresolved?'남은 문제 '+unresolved+'개':''].filter(Boolean).join(' · ')||'이번 회차는 전부 맞혔어.';
+ const allCorrect=s.p.filter((p,i)=>p>0&&!miss(i)).length;
+ if(allDone&&!review())desc+=' 전체 정답은 '+allCorrect+'개야.';
+ main.innerHTML='<article><div id="end"><h1>'+head+'</h1><div class="score">'+(review()?correct+' / '+ids.length:correct*10+'점 / 100점')+'</div><p>'+desc+'</p><div class="endactions">'+(unresolved?btn('continue','이어서 풀기','primary'):todo!==-1?btn('continue',(Math.floor(todo/10)+1)+'회 시작','primary'):'')+(errors?btn('review','틀린 문제 다시 풀기','soft'):'')+(!unresolved&&todo===-1?btn('sets','전체 회차 보기','primary'):'')+'</div>'+btn('browse','풀이 다시 보기','link')+'</div></article>'
+}
+function pick(k){
+ if(s.done||(s.p[id()]&&!waiting(id())))return;
+ s.pending=s.pending.filter(j=>j!==id());s.p[id()]=k;hint=false;render();persist();
+ const e=$('explain');
+ if(e&&e.getBoundingClientRect().bottom>window.innerHeight-70)e.scrollIntoView({block:'start',behavior:'instant'});
+
+}
+function step(n){
+ if(s.done)return;
+ if(pos()+n<0)return;
+ if(pos()+n>=queue().length)s.done=true;
+ else if(review())s.at+=n;
+ else s.i+=n;
+ change()
+}
+function toSet(g,replay=false){
+ s.rev=[];s.pending=[];s.at=0;s.i=first(g);s.done=!replay&&ten(g).every(j=>!!s.p[j]);change()
+}
+function startReview(){
+ const l=queue().filter(j=>miss(j)&&!waiting(j));if(!l.length)return;
+ s.rev=l;s.at=0;s.done=false;
+ s.pending=l.slice();
+ change()
+}
+function show(title,html,cls=''){
+ modal.className=cls;
+ modal.innerHTML='<div class="row"><h2>'+title+'</h2>'+btn('close',icon('cross'),'close','aria-label="닫기"')+'</div>'+html;
+ if(!modal.open)modal.showModal()
+}
+function sets(){
+ let list='';
+ for(let i=0;i<2;i++){
+ const a=ten(i),n=a.filter(j=>s.p[j]).length,m=a.filter(miss).length;
+ list+=btn('g'+i,'<span>'+(i+1)+'회</span><span class="sub">'+(n===10?'완료':n+' / 10')+(m?' · 복습 '+m:'')+'</span>','setrow '+(i===group()?'active':''))
+ }
+ show('5지선다 모의고사','<p>회당 10문항 · 각 10점 · 총 100점<br>수업 자료를 바탕으로 만든 예상 문제야.</p>'+list+btn('storage',icon('save')+'진도 저장과 불러오기','link full small'))
+}
+
+const alpha='0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz';
+function codeFor(st){
+ let compact='';
+ for(let i=0;i<20;i+=2)compact+=alpha[st.p[i]*7+st.p[i+1]];
+ const c=Array.from(compact).reduce((sum,ch,j)=>sum+alpha.indexOf(ch)*(j+1),0)%62;
+ return "X-"+(compact+alpha[c]).match(/.{1,5}/g).join('-')
+}
+function parseCode(raw){
+ const a=raw.replace(/[-\s]/g,'');if(a.length!==12||a[0]!=="X")return;
+ const st=empty();
+ for(let i=0;i<10;i++){
+  const val=alpha.indexOf(a[i+1]);if(val<0||val>48)return;
+  st.p[i*2]=Math.floor(val/7);st.p[i*2+1]=val%7
+ }
+ if(codeFor(st).replace(/-/g,'')!==a)return;
+ const next=st.p.indexOf(0);st.i=next<0?19:next;st.done=next<0;return st
+}
+function storage(){
+ const ok=(okLocal||okDB)&&!fragilePreview();
+ show('내 진도','<p>'+(ok?'이 브라우저에 '+total()+'문제의 기록을 저장했어. 다음에도 같은 파일을 같은 브라우저에서 열어 줘.':'이 화면에서는 진도가 사라질 수 있어. 나가기 전에 아래 파일을 받아 두면 돼.')+'</p>'+
+ btn('download',icon('disk')+'이어풀기 파일 받기','primary full')+
+ '<p class="quiet">지금까지 푼 기록을 담은 파일이야. 다음에 받은 파일을 열면 이어서 풀 수 있어.</p><details'+(ok?'':' open')+'><summary>파일 대신 코드로 이어 풀기</summary><label for="outCode" class="quiet">내 진도 코드</label><input type="text" id="outCode" readonly value="'+codeFor(s)+'"><p class="quiet">이 코드를 복사해 두면 다른 기기에서도 풀던 기록을 불러올 수 있어.</p><label for="inCode" class="small">이전에 저장한 코드</label><input id="inCode" type="text" placeholder="진도 코드 붙여넣기" autocomplete="off" spellcheck="false">'+btn('import','기록 불러오기','soft full')+'<p class="quiet" id="msg" role="status"></p></details><hr>'+btn('reset','처음부터 다시 풀기','muted small full'));
+ $('outCode').addEventListener('click',e=>e.target.select());
+}
+function exportText(){
+ const copy=document.documentElement.cloneNode(true);
+ copy.querySelector('#checkpoint').textContent=JSON.stringify(s);
+ for(const sel of ['#modal','#screen','#notice','#total'])copy.querySelector(sel).innerHTML='';
+ copy.querySelector('#modal').removeAttribute('open');copy.querySelector('#notice').hidden=true;
+ return '<!doctype html>\n'+copy.outerHTML
+}
+function download(){
+ const url=URL.createObjectURL(new Blob([exportText()],{type:'text/html;charset=utf-8'}));
+ const a=document.createElement('a');a.href=url;a.download='IoT_전범위_이어풀기_'+total()+'문제.html';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)
+}
+let replacement=null;
+function command(a){
+ if(!loaded)return;
+ if(/^a[0-4]$/.test(a))return pick(Number(a[1])+1);
+ if(/^g[0-1]$/.test(a)){modal.close();return toSet(Number(a[1]))}
+ switch(a){
+ case 'tip':hint=!hint;render();break;
+ case 'prev':step(-1);break;
+ case 'next':case 'skip':step(1);break;
+ case 'reveal':pick(6);break;
+ case 'zoom':{
+  const key=bank[id()].fig;if(key)show('회로도','<div class="large"><img alt="확대한 회로도" class="'+(/^[a-z]/i.test(key)?'narrow':'')+'" src="'+art[key]+'"></div>','picture');break
+ }
+ case 'sets':sets();break;
+ case 'close':modal.close();break;
+ case 'review':startReview();break;
+ case 'browse':s.done=false;if(review())s.at=0;else s.i=group()*10;change();break;
+ case 'continue':{
+  const current=queue().find(j=>!s.p[j]||waiting(j));
+  const i=current===undefined?nextUnsolved(s.i):current;
+  if(i>=0){if(review()&&s.rev.includes(i)){s.at=s.rev.indexOf(i);s.done=false;change()}else toSet(Math.floor(i/10))}else sets();break
+ }
+ case 'storage':storage();break;
+ case 'download':download();break;
+ case 'import':{
+  let st=parseCode($('inCode').value);
+  if(!st){$('msg').textContent='코드를 확인해 줘. 마지막 한 글자까지 모두 붙여 넣어야 해.';return}
+  replacement=st;
+  show('이 진도로 이어 풀까?','<p>현재 기록 대신 코드에 담긴 '+st.p.filter(Boolean).length+'문제의 기록을 불러올게.</p><div class="row">'+btn('close','취소','muted')+btn('accept','불러오기','primary')+'</div>');break
+ }
+ case 'reset':replacement=empty();show('처음부터 다시 풀까?','<p>현재 저장한 20문제의 풀이 기록이 지워져.</p><div class="row">'+btn('close','취소','muted')+btn('accept','다시 시작','primary')+'</div>');break;
+ case 'accept':if(replacement){s=replacement;replacement=null;modal.close();change()}break;
+ }
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button[data-do]');if(b&&!b.disabled)command(b.dataset.do)});
+modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+document.addEventListener('keydown',e=>{
+ if(!loaded||modal.open||s.done||e.repeat||e.metaKey||e.altKey||e.ctrlKey||e.isComposing)return;
+ if(/^[12345]$/.test(e.key)){e.preventDefault();pick(+e.key)}
+ else if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}
+ else if(e.key==='ArrowRight'&&s.p[id()]&&!waiting(id())){e.preventDefault();step(1)}
+});
+window.addEventListener('storage',e=>{
+ if(e.key!==KEY||!loaded)return;const st=readJSON(e.newValue);
+ if(st&&st.stamp>s.stamp){s=st;hint=false;okLocal=true;storageUI();render()}
+});
+function bootState(stored,local,backup){
+ const arr=[stored,local,backup].filter(valid).sort((a,b)=>b.stamp-a.stamp);
+ return arr[0]||empty()
+}
+async function init(){
+ const snapshot=readJSON($('checkpoint').textContent),cached=await openDB();
+ s=bootState(cached,readLocal(),snapshot);
+ if(!s.done&&s.p[id()]&&!waiting(id())){
+   const next=queue().findIndex((j,k)=>k>pos()&&(!s.p[j]||waiting(j)));
+   if(next>=0){if(review())s.at=next;else s.i=group()*10+next}
+   else if(queue().every(j=>s.p[j]&&!waiting(j)))s.done=true;
+ }
+ loaded=true;render();await persist(false)
+}
+init()
+
+</script>
+</body></html>
