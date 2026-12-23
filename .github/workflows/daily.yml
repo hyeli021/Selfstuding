@@ -1,0 +1,55 @@
+name: Daily study
+on:
+  schedule:
+    - cron: '0 10 * * *'
+    - cron: '17 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-study-main
+  cancel-in-progress: false
+
+jobs:
+  practice:
+    if: github.repository == 'hyeli021/Selfstuding' && github.repository_id == '1376934355' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      TZ: Asia/Seoul
+      GIT_AUTHOR_NAME: hyeli021
+      GIT_COMMITTER_NAME: hyeli021
+      GIT_AUTHOR_EMAIL: 323557684+hyeli021@users.noreply.github.com
+      GIT_COMMITTER_EMAIL: 323557684+hyeli021@users.noreply.github.com
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8
+        with:
+          ref: main
+      - name: 저장소와 오늘 폴더 확인
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh api repos/hyeli021/Selfstuding --jq '[.full_name,.id,.default_branch|tostring]|join(" ")')" = 'hyeli021/Selfstuding 1376934355 main'
+          url=$(git remote get-url --push origin)
+          test "${url%.git}" = 'https://github.com/hyeli021/Selfstuding'
+          base="daily/$(date +%F)"
+          if ! git ls-files "$base/embedded" | grep -q .; then
+            echo "arduino=yes" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Arduino CLI와 UNO R4 보드 패키지 설치
+        if: steps.check.outputs.arduino == 'yes'
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 -o cli.tar.gz https://github.com/arduino/arduino-cli/releases/download/v1.6.1/arduino-cli_1.6.1_Linux_64bit.tar.gz
+          echo "dfc19ec8da960ac5ab8b527a8964ce1ba9252b29bf025971c496efc3294f24c4  cli.tar.gz" | sha256sum -c -
+          tar xzf cli.tar.gz arduino-cli
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+          ./arduino-cli core update-index
+          ./arduino-cli core install arduino:renesas_uno@1.6.0
+      - name: 예제 생성과 테스트 후 main에 한 번만 푸시
+        run: python3 .github/lessons/daily.py --publish
